@@ -1,0 +1,190 @@
+[
+  {
+    "key": "KR-seoul",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-8f19a910-bb05-4cf3-ad79-60a6064e7f1c.png"
+  },
+  {
+    "key": "KR-busan",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-5d6db0e4-0175-4b13-9947-38107bd01dd7.png"
+  },
+  {
+    "key": "JP",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-357c1014-59ca-4c01-840d-e12a02791494.png"
+  },
+  {
+    "key": "JP-tokyo",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-b2e07f5b-a54b-42db-bc00-ccf1b9aef426.png"
+  },
+  {
+    "key": "JP-osaka",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-41e6adaa-aba0-4c10-89e0-daf94e6e5545.png"
+  },
+  {
+    "key": "JP-yokohama",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-a99ad46a-e5d0-49f3-9556-24d8c274a7e2.png"
+  },
+  {
+    "key": "JP-nagoya",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-1f1972bb-2b7a-4d0d-85b0-c9b11b1c621b.png"
+  },
+  {
+    "key": "JP-fukuoka",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-1b5175cb-b5ef-4b21-bf2e-d4180630918b.png"
+  },
+  {
+    "key": "JP-sapporo",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-0b8b71c9-c0cd-478d-b3b5-d2c03e1c518d.png"
+  },
+  {
+    "key": "CN",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-33b77102-fd1b-4a17-b0ab-b50a0ff32078.png"
+  },
+  {
+    "key": "CN-beijing",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-8bab456e-d749-4c15-8e3d-74885e1383ad.png"
+  },
+  {
+    "key": "CN-shanghai",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-c72b23bc-3fb7-4465-bf47-1f94df74dba1.png"
+  },
+  {
+    "key": "CN-guangzhou",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-80f0a3e5-cadb-4e59-890f-b0701de4fea5.png"
+  },
+  {
+    "key": "CN-shenzhen",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-2db7a960-c119-4b0b-997b-4f79b4f0a8c8.png"
+  },
+  {
+    "key": "CN-chengdu",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-d1c80757-c027-48e0-b54f-3946e06c31d2.png"
+  },
+  {
+    "key": "CN-chongqing",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-9ac2891e-d47a-47cb-8b74-6e7f94e262ad.png"
+  },
+  {
+    "key": "TW",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-8ab963b3-ac25-4a4a-a986-b107e0f36c57.png"
+  },
+  {
+    "key": "TW-taipei",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-d8b35da9-44ac-4984-899d-c69f00b69a56.png"
+  },
+  {
+    "key": "TW-kaohsiung",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-4c38faeb-5001-451a-8093-dedc2856ea1a.png"
+  },
+  {
+    "key": "TW-taichung",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-54d1bcde-9c1e-44ca-9340-b440c24c8566.png"
+  },
+  {
+    "key": "MN",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-d5cadfed-857a-4d1e-9618-e3af39be395a.png"
+  },
+  {
+    "key": "MN-ulaanbaatar",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-e4165863-4335-4649-a1b8-ff33aa445d44.png"
+  },
+  {
+    "key": "MN-darkhan",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-b653cfc0-347d-4687-bd35-fb6aad37372e.png"
+  },
+  {
+    "key": "VN",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-f3d7d98a-5d64-4031-af61-4207f811dda8.png"
+  },
+  {
+    "key": "VN-hanoi",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-52fd5a5b-1a9d-4620-b333-85dd0aa5d8d0.png"
+  },
+  {
+    "key": "VN-ho-chi-minh-city",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-11dfe10c-bf40-4b10-a2cc-8eb0f96d72ea.png"
+  },
+  {
+    "key": "VN-da-nang",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-15317386-98c7-4615-8966-5c267c5454e7.png"
+  },
+  {
+    "key": "TH",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-16ad8c99-069c-4baf-a5c1-37cbf308172e.png"
+  },
+  {
+    "key": "TH-bangkok",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-a1511f38-cd4d-4a4c-8601-cf2492c56fa2.png"
+  },
+  {
+    "key": "TH-chiang-mai",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-ccfb7cd3-926f-46b9-a112-ba92b00da75f.png"
+  },
+  {
+    "key": "TH-phuket",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-05265c37-af93-42fc-9e0c-4840f4761d45.png"
+  },
+  {
+    "key": "ID",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-8913be49-03d6-40c9-810f-59d788b5b03a.png"
+  },
+  {
+    "key": "ID-jakarta",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-00188a87-dc3f-439a-9fb4-983598f8b49f.png"
+  },
+  {
+    "key": "ID-surabaya",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-17dce895-381c-4017-a57d-d35f33a70374.png"
+  },
+  {
+    "key": "ID-bali",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-c848547a-4265-4c2e-9bc0-521a96eee182.png"
+  },
+  {
+    "key": "PH",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-8a4fd210-cec4-4a97-b719-c3c9c3258737.png"
+  },
+  {
+    "key": "PH-manila",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-7904da23-5c71-4ce8-b63d-8f53c179ba0a.png"
+  },
+  {
+    "key": "PH-cebu",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-c5379a28-d0c0-4a90-b511-490bfe8abd0c.png"
+  },
+  {
+    "key": "PH-davao",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-c5350d03-3e88-4660-8b6d-61fbed5ad73a.png"
+  },
+  {
+    "key": "MY",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-b45ab1ea-f6ef-499f-8e71-8d68f73c5b84.png"
+  },
+  {
+    "key": "MY-kuala-lumpur",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-a122aba9-113e-4a45-a306-922ae02059df.png"
+  },
+  {
+    "key": "MY-johor-bahru",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-330b0cb3-afcc-40cd-a37e-e10e96b1e25f.png"
+  },
+  {
+    "key": "MY-penang",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-d686b797-a532-4392-ac3e-a2c94c9303ed.png"
+  },
+  {
+    "key": "SG",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-86b2c8a3-db00-43bb-bc1e-6b0ee2258882.png"
+  },
+  {
+    "key": "KR",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-fe351cfd-03e0-421b-a09c-b242fa1019d5.png"
+  },
+  {
+    "key": "MX-monterrey",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-9b98d0aa-3bd1-49fd-a1b4-b77cfcf32ef0.png"
+  },
+  {
+    "key": "SG-singapore",
+    "source": "C:\\Users\\user\\.codex\\generated_images\\01a2535a-5301-7851-b1cb-d51ffa61c629\\exec-2069433f-1c96-4b8b-ae3e-2e6ce6825b3c.png"
+  }
+]

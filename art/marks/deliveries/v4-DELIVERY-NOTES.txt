@@ -1,0 +1,24 @@
+STAMPly / American postal souvenir seals / revision 4
+New artwork: seven US cities and regions.
+Los Angeles, New York, Philadelphia, San Francisco, South Dakota,
+Washington DC and Boston.
+South Dakota is cataloged as a region; all other new entries are cities.
+
+Place and state names are baked into this revision, following the latest reference.
+Date fields are empty in all delivered PNGs.
+The date-placement proof adds a date only for preview.
+seal.name is omitted for these seven files to avoid duplicate place lettering.
+seal.lettering=baked records this behavior.
+The retained earlier designs keep their previous lettering metadata.
+
+Master: art/marks/seal/KEY.png / 1024 x 1024.
+App: assets/marks/seal/KEY.png / 512 x 512 / grayscale+alpha / pure black.
+Visible stamp proportions differ inside the fixed square canvas.
+All exports have at least 6% fully transparent edge padding.
+assets/marks/manifest.json lists primary files and normalized blank date rectangles.
+assets/marks/variants.json retains the earlier Japanese triangle option.
+The seven-design zip is self-contained and lists only its included files.
+The complete zip also retains all prior country and city designs.
+Geographic centers/radii are not supplied; available aliases support address lookup.
+All creation used built-in image_gen. Exact prompts and source records are included.
+Earlier versioned zip files remain unchanged.

@@ -1,0 +1,18 @@
+Tool: built-in image_gen
+Revision: 3
+Seed: not exposed
+
+Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.
+The attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.
+Output: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.
+Keep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.
+Render ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.
+Date area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.
+Texture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.
+
+Place: Kenya.
+Visible impression occupies approximately 66% width and 87% height of the full square.
+Composition: Use the tall giraffe Kenya mark at upper RIGHT in reference image 1. An UPRIGHT DOUBLE RECTANGULAR frame with small stepped corner details and deliberately broken thin edges. A tall giraffe occupies the RIGHT and middle of the frame: recognizable ossicones, long neck, short mane, angular irregular coat patches, shoulders and legs at the lower edge. Its head may elegantly break the top border while remaining within the canvas safety margin. A loose set of vertical wavy postal cancellation lines sits behind the giraffe. KENYA is in bold slab-serif uppercase on a slightly tilted horizontal banner projecting from the upper LEFT side of the main rectangle. Date slot is a clear horizontal outlined field just above the lower border, below the giraffe's main body. Crisp zoological cut-ink details, no other animals, no microtext or dates.
+Exact text (\\n indicates a new title line): "KENYA".
+Suggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.805,0.42,0.07].
+Deliver one standalone original rubber-stamp image only.

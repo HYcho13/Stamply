@@ -1,0 +1,7 @@
+{
+  "PLACES_API_KEY": "Places API(New)를 켠 키",
+  "MAPS_API_KEY": "Maps SDK for Android/iOS를 켠 키",
+  "MAPBOX_ACCESS_TOKEN": "Mapbox 공개 토큰(pk.로 시작). 여정 지도에 쓴다",
+  "SUPABASE_URL": "https://<프로젝트>.supabase.co (비우면 로그인·공유 없이 기기 안에서만 동작)",
+  "SUPABASE_PUBLISHABLE_KEY": "Supabase 프로젝트의 publishable(anon) 키"
+}

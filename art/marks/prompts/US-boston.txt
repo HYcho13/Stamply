@@ -1,0 +1,18 @@
+Tool: built-in image_gen
+Revision: 3
+Seed: not exposed
+
+Use case: stylized-concept. Asset type: a single original Stamply American city/state passport souvenir stamp raster image.
+Input image role: the user's attached collage of US city/state travel postmarks is a STYLE and COMPOSITION reference. Make the ONE specific design described below, not the collage or any other stamp. Capture vintage American travel postmark graphics, distinctive borders and typography, purposeful black silhouettes, fine architectural negative cuts and authentic broken rubber-ink texture. Do not use the generic ornamental European picture-frame treatment from the earlier batch.
+Output one 1024x1024 square PNG, genuinely transparent background and interior negative spaces. Pure BLACK ink only; no white fill, colored ink, grayscale shading, gradient, paper background, shadow, lighting or 3D.
+The stamp itself must preserve its requested shape and visible width/height within the square. Center it upright. Keep at least 6% entirely empty transparent margin around every canvas edge. Do not stretch an oval or rectangle into a square.
+Render ONLY the supplied exact city/state title text in the described positions, spelled exactly, with deliberate condensed vintage uppercase letterforms and readable tracking. No fake microtext, logos, watermarks, official immigration wording, fabricated serials, years, dates or numbers.
+Leave the supplied date area completely empty and transparent. No placeholder text, no filled date, no texture or illustration crossing the blank date area. It must accommodate a later app overlay reading 08 DEC 2026. A thin simple rectangular outline around a blank date field is acceptable; the Boston date field may stay naturally open between rules. Keep the date panel distinct from the lettering.
+Use subtly rough ink edges and small scattered worn gaps, about 8-12 percent of the printed ink surface, preserving crisp main silhouettes and legible titles. Fine details should be selective and useful, not dense gray etching.
+
+Requested subject: Boston, United States.
+Visible stamp width 68% and height 68% of full square.
+Composition: A COMPACT CIRCULAR American postal cancellation date stamp, faithful to the small round Boston mark near the lower center of the attached reference. This is a typography-led circular postmark rather than a landmark picture. BOSTON is bold condensed uppercase curved across the upper ring; MASSACHUSETTS is smaller condensed uppercase around the lower ring. One strong circular outer ink rule and one light inset circle, small distressed gaps and uneven pressure. Two tiny five-point stars or dots separate the upper/lower labels at the sides. The large CENTRAL FIELD is reserved as a completely EMPTY horizontal space for a date, with two discreet short horizontal rules just above and below the date area. A tiny decorative dot below the lower rule is fine. No buildings, no portraits, no number, no ZIP code, no prefilled date, no serial code, no ornate cartouche. Slightly worn sober postal typography, generous clear center.
+Exact lettering (\\n indicates a second title line): "BOSTON\nMASSACHUSETTS".
+Date blank area [x,y,width,height] normalized to whole canvas: [0.295,0.47,0.41,0.1].
+Produce only this one finished stamp, with an empty date space.

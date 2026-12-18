@@ -1,0 +1,243 @@
+{
+  "revision": 5,
+  "tool": "built-in image_gen",
+  "seed": null,
+  "places": 10,
+  "designs": 11,
+  "jobs": [
+    {
+      "key": "ET",
+      "en": "Ethiopia",
+      "ko": "에티오피아",
+      "country": "ET",
+      "kind": "country",
+      "w": 0.8,
+      "h": 0.86,
+      "text": "ETHIOPIA",
+      "date": [
+        0.31,
+        0.81,
+        0.4,
+        0.075
+      ],
+      "description": "Use the upper-left Ethiopia elephant composition in reference image 1. A large FRONTAL AFRICAN ELEPHANT HEAD with broad extended ears, small eyes and a long central hanging trunk. Powerful flat black shadow shapes and transparent cut-out wrinkles, tusks as bold negative contours. A loose burst of long and short thin radial rays extends around the elephant head as an open sunburst. The design is mainly UNFRAMED; no enclosing circle or rectangular picture frame. ETHIOPIA is printed in a slightly tilted small bold rectangular travel-label banner at lower LEFT beside the trunk. Keep a clearly empty horizontal date panel centered at the very bottom below the trunk and label. Authentically worn rubber ink, sparse stippled patches. No other animals, no fabricated inscriptions, no flags."
+    },
+    {
+      "key": "KE",
+      "en": "Kenya",
+      "ko": "케냐",
+      "country": "KE",
+      "kind": "country",
+      "w": 0.66,
+      "h": 0.87,
+      "text": "KENYA",
+      "date": [
+        0.29,
+        0.805,
+        0.42,
+        0.07
+      ],
+      "description": "Use the tall giraffe Kenya mark at upper RIGHT in reference image 1. An UPRIGHT DOUBLE RECTANGULAR frame with small stepped corner details and deliberately broken thin edges. A tall giraffe occupies the RIGHT and middle of the frame: recognizable ossicones, long neck, short mane, angular irregular coat patches, shoulders and legs at the lower edge. Its head may elegantly break the top border while remaining within the canvas safety margin. A loose set of vertical wavy postal cancellation lines sits behind the giraffe. KENYA is in bold slab-serif uppercase on a slightly tilted horizontal banner projecting from the upper LEFT side of the main rectangle. Date slot is a clear horizontal outlined field just above the lower border, below the giraffe's main body. Crisp zoological cut-ink details, no other animals, no microtext or dates."
+    },
+    {
+      "key": "AFRICA",
+      "en": "Africa",
+      "ko": "아프리카 대륙",
+      "country": null,
+      "kind": "continent",
+      "w": 0.66,
+      "h": 0.84,
+      "text": "AFRICA",
+      "date": [
+        0.29,
+        0.7,
+        0.42,
+        0.075
+      ],
+      "description": "Use the central Africa-map postal impression in reference image 1. An UPRIGHT RECTANGULAR travel stamp with slightly rounded double thin borders, lightly chipped corners, offset inset rules and subtle postal waves in the backdrop. The central subject is a large BOLD SOLID BLACK silhouette of the African continent, recognizable coastline and Cape, with Madagascar as a small separate island off the lower right. No internal country boundaries or labels. AFRICA is the large widely tracked slab-serif uppercase title across the bottom of the rectangle. Leave an entirely blank horizontal date field between the lower map silhouette and the AFRICA title. Keep the map dominant and uncluttered. Small broken ink grain in the black silhouette, no watermark, no numeric cancellation code, no flags."
+    },
+    {
+      "key": "MG",
+      "en": "Madagascar",
+      "ko": "마다가스카르",
+      "country": "MG",
+      "kind": "country",
+      "w": 0.88,
+      "h": 0.64,
+      "text": "MADAGASCAR",
+      "date": [
+        0.29,
+        0.705,
+        0.42,
+        0.07
+      ],
+      "description": "Use the wide reclining-wildlife postcard stamp structure at lower LEFT of reference image 1, adapted to a RING-TAILED LEMUR, an appropriate Madagascar animal. A WIDE HORIZONTAL RECTANGLE with double segmented fine border and a few restrained horizontal postal wave lines. MADAGASCAR is a large condensed uppercase header. A ring-tailed lemur lies alert on a low branch across the middle, its small white face with dark eye patches and muzzle clear, upright ears, forepaws together, and its exceptionally long BLACK-AND-TRANSPARENT BANDED TAIL curling toward the right. Two small leaf shapes and simple ground line only. Use strong black animal shadow forms and carved fur contours, not photography. A separate blank horizontal date field is placed BELOW the branch and above the bottom border. No leopard, no copied stock-art text, no microtext, no numeric codes."
+    },
+    {
+      "key": "ZA",
+      "en": "South Africa",
+      "ko": "남아프리카공화국",
+      "country": "ZA",
+      "kind": "country",
+      "w": 0.88,
+      "h": 0.66,
+      "text": "SOUTH AFRICA",
+      "date": [
+        0.29,
+        0.695,
+        0.42,
+        0.07
+      ],
+      "description": "Use the broad oval South Africa wildlife impression at lower RIGHT in reference image 1. A WIDE HORIZONTAL OVAL with two subtly broken concentric border lines. SOUTH AFRICA is the large arched uppercase title in the upper outer band; two tiny five-point stars sit at the left and right. Two LEOPARDS form a coherent central savannah scene: one resting at LEFT with head raised and one seated at RIGHT, clear long tails and distinct rosette spots, selective black engraved shadows with open negative fur patches. A low grass line, very sparse horizontal sun/sky hatching and one tiny distant acacia silhouette. Reserve the lower inner band as a fully blank horizontal date panel. No historical foundation year, no words below the blank date field, no extra slogans, no other animals or buildings."
+    },
+    {
+      "key": "JP-sapporo",
+      "en": "Sapporo",
+      "ko": "삿포로",
+      "country": "JP",
+      "kind": "city",
+      "w": 0.87,
+      "h": 0.83,
+      "text": "SAPPORO\\nJAPAN",
+      "date": [
+        0.29,
+        0.695,
+        0.42,
+        0.075
+      ],
+      "description": "Closely follow reference image 2's Sapporo postal cancellation composition. A LARGE ROUGH CIRCULAR rubber-stamp ring, SAPPORO in widely spaced serif uppercase along the top arc and JAPAN along the bottom arc. Two small outlined hexagonal star badges act as separators on the left and right. The inner circle is a bold black field with a TRANSPARENT NEGATIVE-CUT SILHOUETTE OF HOKKAIDO, Japan's northern island, centered and geographically recognizable; this is not the whole map of Japan. Carved worn ink flecks in the solid ring. Four curved parallel postal cancellation waves trail out to the RIGHT of the circle, staying within the overall safety margin. Make space for a completely blank horizontal date panel in the lower inner circle, UNDER the Hokkaido silhouette and ABOVE JAPAN. The cancellation strokes must NOT cross that blank panel. No clock tower or buildings, no watermark, no paper background."
+    },
+    {
+      "key": "RU",
+      "en": "Russia",
+      "ko": "러시아",
+      "country": "RU",
+      "kind": "country",
+      "w": 0.83,
+      "h": 0.83,
+      "text": "RUSSIA\\nРОССИЯ",
+      "date": [
+        0.31,
+        0.69,
+        0.38,
+        0.07
+      ],
+      "description": "Use the bold circular Russian bear souvenir mark near the upper LEFT of reference image 4. A ROUND double-ring travel seal. RUSSIA in bold tracked serif capitals across the upper arc; the exact Cyrillic word РОССИЯ across the lower arc. Two small star separators at the sides. In the central field a LARGE BLACK BEAR HEAD IN PROFILE faces RIGHT, round ear, long muzzle and a few clear transparent fur and jaw cuts; natural bear anatomy, simple powerful graphic silhouette, not a heraldic double-headed eagle. A clearly empty horizontal date cartouche is placed just BELOW the bear profile and above the lower Cyrillic title. Restrained weathered edge gaps and small grain, no flags, no official government seal, no identification number."
+    },
+    {
+      "key": "RU-moscow",
+      "en": "Moscow",
+      "ko": "모스크바",
+      "country": "RU",
+      "kind": "city",
+      "w": 0.88,
+      "h": 0.63,
+      "text": "MOSCOW\\nRUSSIAN FEDERATION\\nМОСКВА",
+      "date": [
+        0.39,
+        0.665,
+        0.4,
+        0.075
+      ],
+      "description": "Use the wide rectangular MOSCOW mark at middle RIGHT of reference image 4. A WIDE RECTANGULAR frame with small clipped corners, broken double border and tiny restrained corner dividers. The Kremlin Spasskaya CLOCK TOWER stands tall at the LEFT, detailed brick-like black contours, pointed tiered roof and a simple round clock face with hands but NO numbers; its spire breaks the upper border while staying inside the safe margin. At upper RIGHT is MOSCOW in large slab-serif capitals, beneath it RUSSIAN FEDERATION in smaller uppercase, then the exact Cyrillic word МОСКВА. Two low Kremlin wall/tower shapes may extend along the base at left. A broad completely blank horizontal date panel occupies the lower RIGHT below all three title lines. Flat black and transparent architectural cut-ink, no floral ornaments, no microtext, no repeated tiny text around the border."
+    },
+    {
+      "key": "RU-sochi",
+      "en": "Sochi",
+      "ko": "소치",
+      "country": "RU",
+      "kind": "city",
+      "w": 0.88,
+      "h": 0.66,
+      "text": "SOCHI · СОЧИ\\nRUSSIA",
+      "date": [
+        0.29,
+        0.69,
+        0.42,
+        0.075
+      ],
+      "description": "Use the wide oval mountain Sochi seal near the lower middle of reference image 4. A HORIZONTAL OVAL with thin broken concentric outlines. The upper outer arc reads SOCHI · СОЧИ, using the exact Latin and Cyrillic title. RUSSIA is smaller curved uppercase along the bottom. In the center, broad layered CAUCASUS MOUNTAIN ridges have white-transparent snow cuts and bold black rock shadow shapes; they are a wide range, not a single Swiss Matterhorn. A restrained fan of thin radial sun rays rises behind the mountains. A few low coastal water strokes evoke the Black Sea. Keep a wholly blank horizontal date field below the mountain scene and above the RUSSIA footer, with no water/ray lines crossing it. Worn rubber ink, no flags, no official emblems, no fabricated dates."
+    },
+    {
+      "key": "RU-volgograd",
+      "en": "Volgograd",
+      "ko": "볼고그라드",
+      "country": "RU",
+      "kind": "city",
+      "w": 0.59,
+      "h": 0.86,
+      "text": "VOLGOGRAD\\nРОССИЯ",
+      "date": [
+        0.32,
+        0.775,
+        0.36,
+        0.07
+      ],
+      "description": "Use the UPRIGHT narrow Volgograd badge at top LEFT of reference image 4. The outer silhouette is a tall rectangular cartouche with a gently arched top and curved bottom, double lightly broken contour. VOLGOGRAD curves across the top and the exact Cyrillic word РОССИЯ curves along the bottom. The central subject is the recognizable Motherland Calls monument: a large dynamic female stone-figure silhouette with one arm raising a long sword above her head, the other arm extended sideways, deeply flowing windblown dress, and a small solid pedestal. Long thin rays spread outward from behind the figure. Use bold black monumental carved forms and clear transparent cloth cuts, not a photographic person. Reserve a blank horizontal date slot below the pedestal and above the lower Cyrillic title. No years, no official government seal or military insignia."
+    },
+    {
+      "key": "RU@2",
+      "en": "Russia - Entry Rectangle",
+      "ko": "러시아 · 사각 입국형",
+      "country": "RU",
+      "kind": "variant",
+      "parent": "RU",
+      "w": 0.88,
+      "h": 0.55,
+      "text": "РОССИЯ\\nRUSSIA\\nRUSSIAN FEDERATION",
+      "date": [
+        0.255,
+        0.455,
+        0.49,
+        0.115
+      ],
+      "description": "Use the broad RECTANGULAR travel-entry rubber-ink layout in reference image 3 as inspiration for an ORIGINAL DECORATIVE TRAVEL SOUVENIR, not an exact official passport-stamp replica. One single stamp impression, not two overlapping stamps or a passport page. A wide outer rectangle and a second inset rectangle define the graphic. Small airplane silhouette at upper LEFT, two small star separators, exact Cyrillic РОССИЯ across the upper header with RUSSIA small beneath, RUSSIAN FEDERATION as a modest bottom footer. The large CENTER is a completely EMPTY horizontal date rectangle, occupying nearly half the canvas width and generous height. A small simple right-facing travel arrow may sit OUTSIDE the date rectangle at its right edge. Lightly uneven pressure and broken ink borders, two or three simple short diagonal decorative lines at left. No date, no year, no numbers, no serial, no airport codes, no official coat of arms, no security guilloche or authentication marks."
+    }
+  ],
+  "prompts": [
+    {
+      "key": "ET",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Ethiopia.\nVisible impression occupies approximately 80% width and 86% height of the full square.\nComposition: Use the upper-left Ethiopia elephant composition in reference image 1. A large FRONTAL AFRICAN ELEPHANT HEAD with broad extended ears, small eyes and a long central hanging trunk. Powerful flat black shadow shapes and transparent cut-out wrinkles, tusks as bold negative contours. A loose burst of long and short thin radial rays extends around the elephant head as an open sunburst. The design is mainly UNFRAMED; no enclosing circle or rectangular picture frame. ETHIOPIA is printed in a slightly tilted small bold rectangular travel-label banner at lower LEFT beside the trunk. Keep a clearly empty horizontal date panel centered at the very bottom below the trunk and label. Authentically worn rubber ink, sparse stippled patches. No other animals, no fabricated inscriptions, no flags.\nExact text (\\\\n indicates a new title line): \"ETHIOPIA\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.31,0.81,0.4,0.075].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "KE",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Kenya.\nVisible impression occupies approximately 66% width and 87% height of the full square.\nComposition: Use the tall giraffe Kenya mark at upper RIGHT in reference image 1. An UPRIGHT DOUBLE RECTANGULAR frame with small stepped corner details and deliberately broken thin edges. A tall giraffe occupies the RIGHT and middle of the frame: recognizable ossicones, long neck, short mane, angular irregular coat patches, shoulders and legs at the lower edge. Its head may elegantly break the top border while remaining within the canvas safety margin. A loose set of vertical wavy postal cancellation lines sits behind the giraffe. KENYA is in bold slab-serif uppercase on a slightly tilted horizontal banner projecting from the upper LEFT side of the main rectangle. Date slot is a clear horizontal outlined field just above the lower border, below the giraffe's main body. Crisp zoological cut-ink details, no other animals, no microtext or dates.\nExact text (\\\\n indicates a new title line): \"KENYA\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.805,0.42,0.07].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "AFRICA",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Africa.\nVisible impression occupies approximately 66% width and 84% height of the full square.\nComposition: Use the central Africa-map postal impression in reference image 1. An UPRIGHT RECTANGULAR travel stamp with slightly rounded double thin borders, lightly chipped corners, offset inset rules and subtle postal waves in the backdrop. The central subject is a large BOLD SOLID BLACK silhouette of the African continent, recognizable coastline and Cape, with Madagascar as a small separate island off the lower right. No internal country boundaries or labels. AFRICA is the large widely tracked slab-serif uppercase title across the bottom of the rectangle. Leave an entirely blank horizontal date field between the lower map silhouette and the AFRICA title. Keep the map dominant and uncluttered. Small broken ink grain in the black silhouette, no watermark, no numeric cancellation code, no flags.\nExact text (\\\\n indicates a new title line): \"AFRICA\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.7,0.42,0.075].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "MG",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Madagascar.\nVisible impression occupies approximately 88% width and 64% height of the full square.\nComposition: Use the wide reclining-wildlife postcard stamp structure at lower LEFT of reference image 1, adapted to a RING-TAILED LEMUR, an appropriate Madagascar animal. A WIDE HORIZONTAL RECTANGLE with double segmented fine border and a few restrained horizontal postal wave lines. MADAGASCAR is a large condensed uppercase header. A ring-tailed lemur lies alert on a low branch across the middle, its small white face with dark eye patches and muzzle clear, upright ears, forepaws together, and its exceptionally long BLACK-AND-TRANSPARENT BANDED TAIL curling toward the right. Two small leaf shapes and simple ground line only. Use strong black animal shadow forms and carved fur contours, not photography. A separate blank horizontal date field is placed BELOW the branch and above the bottom border. No leopard, no copied stock-art text, no microtext, no numeric codes.\nExact text (\\\\n indicates a new title line): \"MADAGASCAR\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.705,0.42,0.07].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "ZA",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: South Africa.\nVisible impression occupies approximately 88% width and 66% height of the full square.\nComposition: Use the broad oval South Africa wildlife impression at lower RIGHT in reference image 1. A WIDE HORIZONTAL OVAL with two subtly broken concentric border lines. SOUTH AFRICA is the large arched uppercase title in the upper outer band; two tiny five-point stars sit at the left and right. Two LEOPARDS form a coherent central savannah scene: one resting at LEFT with head raised and one seated at RIGHT, clear long tails and distinct rosette spots, selective black engraved shadows with open negative fur patches. A low grass line, very sparse horizontal sun/sky hatching and one tiny distant acacia silhouette. Reserve the lower inner band as a fully blank horizontal date panel. No historical foundation year, no words below the blank date field, no extra slogans, no other animals or buildings.\nExact text (\\\\n indicates a new title line): \"SOUTH AFRICA\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.695,0.42,0.07].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "JP-sapporo",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Sapporo.\nVisible impression occupies approximately 87% width and 83% height of the full square.\nComposition: Closely follow reference image 2's Sapporo postal cancellation composition. A LARGE ROUGH CIRCULAR rubber-stamp ring, SAPPORO in widely spaced serif uppercase along the top arc and JAPAN along the bottom arc. Two small outlined hexagonal star badges act as separators on the left and right. The inner circle is a bold black field with a TRANSPARENT NEGATIVE-CUT SILHOUETTE OF HOKKAIDO, Japan's northern island, centered and geographically recognizable; this is not the whole map of Japan. Carved worn ink flecks in the solid ring. Four curved parallel postal cancellation waves trail out to the RIGHT of the circle, staying within the overall safety margin. Make space for a completely blank horizontal date panel in the lower inner circle, UNDER the Hokkaido silhouette and ABOVE JAPAN. The cancellation strokes must NOT cross that blank panel. No clock tower or buildings, no watermark, no paper background.\nExact text (\\\\n indicates a new title line): \"SAPPORO\\nJAPAN\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.695,0.42,0.075].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "RU",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Russia.\nVisible impression occupies approximately 83% width and 83% height of the full square.\nComposition: Use the bold circular Russian bear souvenir mark near the upper LEFT of reference image 4. A ROUND double-ring travel seal. RUSSIA in bold tracked serif capitals across the upper arc; the exact Cyrillic word РОССИЯ across the lower arc. Two small star separators at the sides. In the central field a LARGE BLACK BEAR HEAD IN PROFILE faces RIGHT, round ear, long muzzle and a few clear transparent fur and jaw cuts; natural bear anatomy, simple powerful graphic silhouette, not a heraldic double-headed eagle. A clearly empty horizontal date cartouche is placed just BELOW the bear profile and above the lower Cyrillic title. Restrained weathered edge gaps and small grain, no flags, no official government seal, no identification number.\nExact text (\\\\n indicates a new title line): \"RUSSIA\\nРОССИЯ\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.31,0.69,0.38,0.07].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "RU-moscow",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Moscow.\nVisible impression occupies approximately 88% width and 63% height of the full square.\nComposition: Use the wide rectangular MOSCOW mark at middle RIGHT of reference image 4. A WIDE RECTANGULAR frame with small clipped corners, broken double border and tiny restrained corner dividers. The Kremlin Spasskaya CLOCK TOWER stands tall at the LEFT, detailed brick-like black contours, pointed tiered roof and a simple round clock face with hands but NO numbers; its spire breaks the upper border while staying inside the safe margin. At upper RIGHT is MOSCOW in large slab-serif capitals, beneath it RUSSIAN FEDERATION in smaller uppercase, then the exact Cyrillic word МОСКВА. Two low Kremlin wall/tower shapes may extend along the base at left. A broad completely blank horizontal date panel occupies the lower RIGHT below all three title lines. Flat black and transparent architectural cut-ink, no floral ornaments, no microtext, no repeated tiny text around the border.\nExact text (\\\\n indicates a new title line): \"MOSCOW\\nRUSSIAN FEDERATION\\nМОСКВА\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.39,0.665,0.4,0.075].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "RU-sochi",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Sochi.\nVisible impression occupies approximately 88% width and 66% height of the full square.\nComposition: Use the wide oval mountain Sochi seal near the lower middle of reference image 4. A HORIZONTAL OVAL with thin broken concentric outlines. The upper outer arc reads SOCHI · СОЧИ, using the exact Latin and Cyrillic title. RUSSIA is smaller curved uppercase along the bottom. In the center, broad layered CAUCASUS MOUNTAIN ridges have white-transparent snow cuts and bold black rock shadow shapes; they are a wide range, not a single Swiss Matterhorn. A restrained fan of thin radial sun rays rises behind the mountains. A few low coastal water strokes evoke the Black Sea. Keep a wholly blank horizontal date field below the mountain scene and above the RUSSIA footer, with no water/ray lines crossing it. Worn rubber ink, no flags, no official emblems, no fabricated dates.\nExact text (\\\\n indicates a new title line): \"SOCHI · СОЧИ\\nRUSSIA\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.69,0.42,0.075].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "RU-volgograd",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Volgograd.\nVisible impression occupies approximately 59% width and 86% height of the full square.\nComposition: Use the UPRIGHT narrow Volgograd badge at top LEFT of reference image 4. The outer silhouette is a tall rectangular cartouche with a gently arched top and curved bottom, double lightly broken contour. VOLGOGRAD curves across the top and the exact Cyrillic word РОССИЯ curves along the bottom. The central subject is the recognizable Motherland Calls monument: a large dynamic female stone-figure silhouette with one arm raising a long sword above her head, the other arm extended sideways, deeply flowing windblown dress, and a small solid pedestal. Long thin rays spread outward from behind the figure. Use bold black monumental carved forms and clear transparent cloth cuts, not a photographic person. Reserve a blank horizontal date slot below the pedestal and above the lower Cyrillic title. No years, no official government seal or military insignia.\nExact text (\\\\n indicates a new title line): \"VOLGOGRAD\\nРОССИЯ\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.32,0.775,0.36,0.07].\nDeliver one standalone original rubber-stamp image only."
+    },
+    {
+      "key": "RU@2",
+      "prompt": "Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.\nThe attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.\nOutput: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.\nKeep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.\nRender ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.\nDate area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.\nTexture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.\n\nPlace: Russia - Entry Rectangle.\nVisible impression occupies approximately 88% width and 55% height of the full square.\nComposition: Use the broad RECTANGULAR travel-entry rubber-ink layout in reference image 3 as inspiration for an ORIGINAL DECORATIVE TRAVEL SOUVENIR, not an exact official passport-stamp replica. One single stamp impression, not two overlapping stamps or a passport page. A wide outer rectangle and a second inset rectangle define the graphic. Small airplane silhouette at upper LEFT, two small star separators, exact Cyrillic РОССИЯ across the upper header with RUSSIA small beneath, RUSSIAN FEDERATION as a modest bottom footer. The large CENTER is a completely EMPTY horizontal date rectangle, occupying nearly half the canvas width and generous height. A small simple right-facing travel arrow may sit OUTSIDE the date rectangle at its right edge. Lightly uneven pressure and broken ink borders, two or three simple short diagonal decorative lines at left. No date, no year, no numbers, no serial, no airport codes, no official coat of arms, no security guilloche or authentication marks.\nExact text (\\\\n indicates a new title line): \"РОССИЯ\\nRUSSIA\\nRUSSIAN FEDERATION\".\nSuggested clear date field [x,y,width,height] normalized to full canvas: [0.255,0.455,0.49,0.115].\nDeliver one standalone original rubber-stamp image only."
+    }
+  ]
+}

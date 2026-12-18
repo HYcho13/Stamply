@@ -1,0 +1,18 @@
+Tool: built-in image_gen
+Revision: 3
+Seed: not exposed
+
+Use case: stylized-concept. Asset type: a single original Stamply American city/state passport souvenir stamp raster image.
+Input image role: the user's attached collage of US city/state travel postmarks is a STYLE and COMPOSITION reference. Make the ONE specific design described below, not the collage or any other stamp. Capture vintage American travel postmark graphics, distinctive borders and typography, purposeful black silhouettes, fine architectural negative cuts and authentic broken rubber-ink texture. Do not use the generic ornamental European picture-frame treatment from the earlier batch.
+Output one 1024x1024 square PNG, genuinely transparent background and interior negative spaces. Pure BLACK ink only; no white fill, colored ink, grayscale shading, gradient, paper background, shadow, lighting or 3D.
+The stamp itself must preserve its requested shape and visible width/height within the square. Center it upright. Keep at least 6% entirely empty transparent margin around every canvas edge. Do not stretch an oval or rectangle into a square.
+Render ONLY the supplied exact city/state title text in the described positions, spelled exactly, with deliberate condensed vintage uppercase letterforms and readable tracking. No fake microtext, logos, watermarks, official immigration wording, fabricated serials, years, dates or numbers.
+Leave the supplied date area completely empty and transparent. No placeholder text, no filled date, no texture or illustration crossing the blank date area. It must accommodate a later app overlay reading 08 DEC 2026. A thin simple rectangular outline around a blank date field is acceptable; the Boston date field may stay naturally open between rules. Keep the date panel distinct from the lettering.
+Use subtly rough ink edges and small scattered worn gaps, about 8-12 percent of the printed ink surface, preserving crisp main silhouettes and legible titles. Fine details should be selective and useful, not dense gray etching.
+
+Requested subject: Los Angeles, United States.
+Visible stamp width 88% and height 66% of full square.
+Composition: A wide HORIZONTAL OVAL postal souvenir stamp. LOS ANGELES curves across the upper outer band; CALIFORNIA curves across the lower outer band, matching the oval Los Angeles mark at left-center of the attached reference. A compact ART DECO city skyline occupies the inner oval, with Los Angeles City Hall as the central tall stepped tower, bold geometric neighboring buildings and radiating straight sunburst/spotlight rays behind the tower. A tiny palm silhouette may sit at one edge. Thin double oval rules, a few tiny separator dots, slightly irregular worn borders. Keep the city architecture in the upper/middle inner field and leave a clear horizontal date panel under it, above the lower curved lettering. Strong angular cut-ink geometry with balanced open space; not an ornate landscape painting, no generic Gothic architecture.
+Exact lettering (\\n indicates a second title line): "LOS ANGELES\nCALIFORNIA".
+Date blank area [x,y,width,height] normalized to whole canvas: [0.29,0.65,0.42,0.075].
+Produce only this one finished stamp, with an empty date space.

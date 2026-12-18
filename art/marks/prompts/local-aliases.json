@@ -1,0 +1,196 @@
+{
+  "DE-munich": [
+    "München"
+  ],
+  "DE-frankfurt": [
+    "Frankfurt am Main"
+  ],
+  "IT-rome": [
+    "Roma"
+  ],
+  "IT-milan": [
+    "Milano"
+  ],
+  "IT-naples": [
+    "Napoli"
+  ],
+  "IT-florence": [
+    "Firenze"
+  ],
+  "ES-seville": [
+    "Sevilla"
+  ],
+  "PT-lisbon": [
+    "Lisboa"
+  ],
+  "BE-brussels": [
+    "Bruxelles",
+    "Brussel"
+  ],
+  "BE-antwerp": [
+    "Antwerpen"
+  ],
+  "CH-bern": [
+    "Berne"
+  ],
+  "CH-zurich": [
+    "Zürich"
+  ],
+  "CH-geneva": [
+    "Genève"
+  ],
+  "AT-vienna": [
+    "Wien"
+  ],
+  "CZ-prague": [
+    "Praha"
+  ],
+  "PL-warsaw": [
+    "Warszawa"
+  ],
+  "PL-krakow": [
+    "Kraków"
+  ],
+  "GR-athens": [
+    "Αθήνα"
+  ],
+  "GR-thessaloniki": [
+    "Θεσσαλονίκη"
+  ],
+  "SE-stockholm": [
+    "Stockholm"
+  ],
+  "SE-gothenburg": [
+    "Göteborg"
+  ],
+  "DK-copenhagen": [
+    "København"
+  ],
+  "DK-aarhus": [
+    "Århus"
+  ],
+  "TR-istanbul": [
+    "İstanbul"
+  ],
+  "TR-izmir": [
+    "İzmir"
+  ],
+  "US-washington-dc": [
+    "Washington DC",
+    "Washington, D.C."
+  ],
+  "CA-montreal": [
+    "Montréal"
+  ],
+  "MX-mexico-city": [
+    "Ciudad de México",
+    "Mexico DF"
+  ],
+  "KR-seoul": [
+    "서울특별시"
+  ],
+  "KR-busan": [
+    "부산광역시"
+  ],
+  "JP-tokyo": [
+    "東京",
+    "東京都"
+  ],
+  "JP-osaka": [
+    "大阪",
+    "大阪府"
+  ],
+  "JP-yokohama": [
+    "横浜",
+    "横浜市"
+  ],
+  "JP-nagoya": [
+    "名古屋",
+    "名古屋市"
+  ],
+  "JP-fukuoka": [
+    "福岡",
+    "福岡市"
+  ],
+  "JP-sapporo": [
+    "札幌",
+    "札幌市"
+  ],
+  "CN-beijing": [
+    "北京",
+    "北京市"
+  ],
+  "CN-shanghai": [
+    "上海",
+    "上海市"
+  ],
+  "CN-guangzhou": [
+    "广州",
+    "广州市"
+  ],
+  "CN-shenzhen": [
+    "深圳",
+    "深圳市"
+  ],
+  "CN-chengdu": [
+    "成都",
+    "成都市"
+  ],
+  "CN-chongqing": [
+    "重庆",
+    "重庆市"
+  ],
+  "TW-taipei": [
+    "台北",
+    "臺北",
+    "臺北市",
+    "台北市"
+  ],
+  "TW-kaohsiung": [
+    "高雄",
+    "高雄市"
+  ],
+  "TW-taichung": [
+    "台中",
+    "臺中",
+    "臺中市"
+  ],
+  "MN-ulaanbaatar": [
+    "Улаанбаатар"
+  ],
+  "MN-darkhan": [
+    "Дархан"
+  ],
+  "VN-hanoi": [
+    "Hà Nội"
+  ],
+  "VN-ho-chi-minh-city": [
+    "Hồ Chí Minh",
+    "Ho Chi Minh",
+    "Saigon",
+    "Sài Gòn"
+  ],
+  "VN-da-nang": [
+    "Đà Nẵng",
+    "Da Nang"
+  ],
+  "TH-bangkok": [
+    "กรุงเทพมหานคร",
+    "Krung Thep"
+  ],
+  "TH-chiang-mai": [
+    "เชียงใหม่"
+  ],
+  "TH-phuket": [
+    "ภูเก็ต"
+  ],
+  "MY-penang": [
+    "Pulau Pinang",
+    "Pinang"
+  ],
+  "SG-singapore": [
+    "新加坡",
+    "Singapura",
+    "சிங்கப்பூர்"
+  ]
+}

@@ -1,0 +1,31 @@
+STAMPly detailed passport-seal collection / revision 2
+
+Contents: 34 country seals + 97 city/regional seals = 131 individually generated designs.
+This delivery contains seals only.
+Canvas: 1024 x 1024 PNG master; 512 x 512 PNG app asset.
+App format: grayscale + alpha (LA), black ink with genuine transparency.
+Artwork contours, proportions and visible sizes vary within the square canvas.
+Artwork has at least 6% transparent margin on each side.
+Fine engraved details intentionally increase detail beyond the first simple-icon draft.
+
+art/marks/seal/ : normalized 1024px masters.
+assets/marks/seal/ : ready-to-use 512px app images.
+assets/marks/manifest.json : version-1 country/city catalog and measured blank text boxes.
+art/marks/prompts/ : actual prompts and built-in tool records.
+preview/v2/ : colored proof sheets and a neutral name/date placement proof.
+tool/build_marks.py : size/format conversion, field measurement and preview generation.
+tool/package_marks.py : completeness validation and packaging.
+
+Names and dates shown in proof sheets are preview overlays.
+No lettering, fixed travel date or color is baked into delivered PNGs.
+The date/name boxes are normalized [x,y,width,height] on the full square canvas.
+Name boxes are optional; omitted where a safely empty name field was not detected.
+Cities include English, Korean and available local-script aliases for address matching.
+Geographic centers and radiusKm are not supplied; coordinate lookup needs a separate verified location catalog.
+California, Bali and Penang remain listed under cities for compatibility, with kind=region.
+No application code or database migration is included.
+
+Actual app image total: 11,640,736 bytes.
+Optional name boxes omitted: GB-manchester, BE-antwerp, PL-krakow, JP-tokyo, TH-chiang-mai.
+Generation used built-in image_gen. Seeds are not exposed.
+Original native tool outputs remain separately in art/marks/generated-v2/ in the workspace.

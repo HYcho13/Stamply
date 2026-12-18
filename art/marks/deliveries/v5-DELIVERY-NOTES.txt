@@ -1,0 +1,25 @@
+STAMPly / Africa, Sapporo and Russia / revision 5
+New artwork: ten places, eleven designs.
+Africa: Ethiopia, Kenya, Madagascar, South Africa, and an Africa continent mark.
+Japan: a new Sapporo/Hokkaido circular cancellation design.
+Russia: a national bear seal, Moscow, Sochi, Volgograd,
+plus an alternative rectangular Russia travel-entry style mark.
+
+Place names are baked into the new artwork; all date fields are empty.
+Preview dates are overlays and are not baked into any delivered PNG.
+seal.name is omitted on the new assets to avoid duplicate place lettering.
+seal.lettering=baked records this distinction.
+Older catalog entries retain their previous lettering metadata.
+
+Master: art/marks/seal/KEY.png / 1024 x 1024.
+App: assets/marks/seal/KEY.png / 512 x 512 / grayscale+alpha / pure black.
+Both versions have at least 6% fully transparent padding.
+Individual stamp proportions vary inside the fixed square canvas.
+assets/marks/manifest.json lists primary artwork and measured blank date rectangles.
+AFRICA is a continent in the optional regions collection, not a country code.
+assets/marks/variants.json retains JP@2 and adds RU@2 as an alternative to RU.
+The eleven-design zip is self-contained and lists only its included files.
+The full zip retains the earlier country/city designs and updates Sapporo.
+Available names and aliases support text lookup; geographic centers/radii are not supplied.
+All image creation used built-in image_gen. Actual prompts and source records are included.
+Earlier versioned zip files remain unchanged.

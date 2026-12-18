@@ -1,0 +1,18 @@
+Tool: built-in image_gen
+Revision: 3
+Seed: not exposed
+
+Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.
+The attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.
+Output: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.
+Keep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.
+Render ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.
+Date area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.
+Texture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.
+
+Place: Russia - Entry Rectangle.
+Visible impression occupies approximately 88% width and 55% height of the full square.
+Composition: Use the broad RECTANGULAR travel-entry rubber-ink layout in reference image 3 as inspiration for an ORIGINAL DECORATIVE TRAVEL SOUVENIR, not an exact official passport-stamp replica. One single stamp impression, not two overlapping stamps or a passport page. A wide outer rectangle and a second inset rectangle define the graphic. Small airplane silhouette at upper LEFT, two small star separators, exact Cyrillic РОССИЯ across the upper header with RUSSIA small beneath, RUSSIAN FEDERATION as a modest bottom footer. The large CENTER is a completely EMPTY horizontal date rectangle, occupying nearly half the canvas width and generous height. A small simple right-facing travel arrow may sit OUTSIDE the date rectangle at its right edge. Lightly uneven pressure and broken ink borders, two or three simple short diagonal decorative lines at left. No date, no year, no numbers, no serial, no airport codes, no official coat of arms, no security guilloche or authentication marks.
+Exact text (\\n indicates a new title line): "РОССИЯ\nRUSSIA\nRUSSIAN FEDERATION".
+Suggested clear date field [x,y,width,height] normalized to full canvas: [0.255,0.455,0.49,0.115].
+Deliver one standalone original rubber-stamp image only.

@@ -1,0 +1,5159 @@
+{
+  "version": 1,
+  "countries": {
+    "GB": {
+      "name": {
+        "en": "United Kingdom",
+        "ko": "영국"
+      },
+      "seal": {
+        "file": "GB.png",
+        "date": [
+          0.32129,
+          0.75,
+          0.35742,
+          0.05371
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.20117,
+            0.3916,
+            0.07617
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07617,
+          0.86035,
+          0.84766
+        ]
+      },
+      "postage": "GB.webp"
+    },
+    "FR": {
+      "name": {
+        "en": "France",
+        "ko": "프랑스"
+      },
+      "seal": {
+        "file": "FR.png",
+        "date": [
+          0.33887,
+          0.77051,
+          0.32227,
+          0.04492
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.24512,
+            0.33984,
+            0.03125
+          ]
+        },
+        "bbox": [
+          0.07031,
+          0.13184,
+          0.85938,
+          0.73535
+        ]
+      },
+      "postage": "FR.webp"
+    },
+    "DE": {
+      "name": {
+        "en": "Germany",
+        "ko": "독일"
+      },
+      "seal": {
+        "file": "DE.png",
+        "date": [
+          0.36719,
+          0.69531,
+          0.2666,
+          0.04102
+        ],
+        "name": {
+          "box": [
+            0.39062,
+            0.2793,
+            0.2666,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.10156,
+          0.1748,
+          0.7959,
+          0.65039
+        ]
+      },
+      "postage": "DE.webp"
+    },
+    "IT": {
+      "name": {
+        "en": "Italy",
+        "ko": "이탈리아"
+      },
+      "seal": {
+        "file": "IT.png",
+        "date": [
+          0.41797,
+          0.78418,
+          0.1875,
+          0.03613
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.22363,
+            0.29004,
+            0.06641
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.09668,
+          0.63965,
+          0.80664
+        ]
+      },
+      "postage": "IT.webp"
+    },
+    "ES": {
+      "name": {
+        "en": "Spain",
+        "ko": "스페인"
+      },
+      "seal": {
+        "file": "ES.png",
+        "date": [
+          0.33789,
+          0.78223,
+          0.32324,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.3418,
+            0.24707,
+            0.33984,
+            0.06836
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.13281,
+          0.86035,
+          0.73438
+        ]
+      },
+      "postage": "ES.webp"
+    },
+    "PT": {
+      "name": {
+        "en": "Portugal",
+        "ko": "포르투갈"
+      },
+      "seal": {
+        "file": "PT.png",
+        "date": [
+          0.37207,
+          0.7041,
+          0.25586,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.32617,
+            0.2832,
+            0.34766,
+            0.03906
+          ]
+        },
+        "bbox": [
+          0.11816,
+          0.1748,
+          0.76367,
+          0.65039
+        ]
+      },
+      "postage": "PT.webp"
+    },
+    "NL": {
+      "name": {
+        "en": "Netherlands",
+        "ko": "네덜란드"
+      },
+      "seal": {
+        "file": "NL.png",
+        "date": [
+          0.345703,
+          0.67188,
+          0.310547,
+          0.0498
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.12012,
+          0.10449,
+          0.75879,
+          0.79004
+        ]
+      },
+      "postage": "NL.webp"
+    },
+    "BE": {
+      "name": {
+        "en": "Belgium",
+        "ko": "벨기에"
+      },
+      "seal": {
+        "file": "BE.png",
+        "date": [
+          0.39062,
+          0.80664,
+          0.21973,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.19043,
+            0.3916,
+            0.03906
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85059
+        ]
+      },
+      "postage": "BE.webp"
+    },
+    "CH": {
+      "name": {
+        "en": "Switzerland",
+        "ko": "스위스"
+      },
+      "seal": {
+        "file": "CH.png",
+        "date": [
+          0.365234,
+          0.6875,
+          0.271484,
+          0.04004
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.14062,
+          0.16504,
+          0.71875,
+          0.66992
+        ]
+      },
+      "postage": "CH.webp"
+    },
+    "AT": {
+      "name": {
+        "en": "Austria",
+        "ko": "오스트리아"
+      },
+      "seal": {
+        "file": "AT.png",
+        "date": [
+          0.35547,
+          0.78516,
+          0.28906,
+          0.05273
+        ],
+        "name": {
+          "box": [
+            0.31641,
+            0.19336,
+            0.3916,
+            0.06348
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85059
+        ]
+      },
+      "postage": "AT.webp"
+    },
+    "CZ": {
+      "name": {
+        "en": "Czechia",
+        "ko": "체코"
+      },
+      "seal": {
+        "file": "CZ.png",
+        "date": [
+          0.31836,
+          0.68652,
+          0.36328,
+          0.04004
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.29688,
+            0.50293,
+            0.03906
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24414,
+          0.87402,
+          0.51074
+        ]
+      },
+      "postage": "CZ.webp"
+    },
+    "PL": {
+      "name": {
+        "en": "Poland",
+        "ko": "폴란드"
+      },
+      "seal": {
+        "file": "PL.png",
+        "date": [
+          0.39258,
+          0.77734,
+          0.21387,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.20703,
+            0.29004,
+            0.04688
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.10449,
+          0.63965,
+          0.79102
+        ]
+      },
+      "postage": "PL.webp"
+    },
+    "HU": {
+      "name": {
+        "en": "Hungary",
+        "ko": "헝가리"
+      },
+      "seal": {
+        "file": "HU.png",
+        "date": [
+          0.40332,
+          0.70703,
+          0.2168,
+          0.02344
+        ],
+        "name": {
+          "box": [
+            0.33301,
+            0.28906,
+            0.33398,
+            0.03613
+          ]
+        },
+        "bbox": [
+          0.13281,
+          0.21484,
+          0.73438,
+          0.57031
+        ]
+      },
+      "postage": "HU.webp"
+    },
+    "GR": {
+      "name": {
+        "en": "Greece",
+        "ko": "그리스"
+      },
+      "seal": {
+        "file": "GR.png",
+        "date": [
+          0.36523,
+          0.6875,
+          0.29297,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.30273,
+            0.39844,
+            0.04004
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21973,
+          0.87402,
+          0.55957
+        ]
+      },
+      "postage": "GR.webp"
+    },
+    "SE": {
+      "name": {
+        "en": "Sweden",
+        "ko": "스웨덴"
+      },
+      "seal": {
+        "file": "SE.png",
+        "date": [
+          0.40234,
+          0.6875,
+          0.21973,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.29199,
+            0.33887,
+            0.04492
+          ]
+        },
+        "bbox": [
+          0.12793,
+          0.1748,
+          0.74414,
+          0.65039
+        ]
+      },
+      "postage": "SE.webp"
+    },
+    "NO": {
+      "name": {
+        "en": "Norway",
+        "ko": "노르웨이"
+      },
+      "seal": {
+        "file": "NO.png",
+        "date": [
+          0.34961,
+          0.76855,
+          0.32324,
+          0.04102
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.30664,
+            0.3916,
+            0.05469
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.14258,
+          0.86035,
+          0.71387
+        ]
+      },
+      "postage": "NO.webp"
+    },
+    "DK": {
+      "name": {
+        "en": "Denmark",
+        "ko": "덴마크"
+      },
+      "seal": {
+        "file": "DK.png",
+        "date": [
+          0.35547,
+          0.79199,
+          0.28906,
+          0.05176
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.1875,
+            0.3916,
+            0.02734
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85059
+        ]
+      },
+      "postage": "DK.webp"
+    },
+    "FI": {
+      "name": {
+        "en": "Finland",
+        "ko": "핀란드"
+      },
+      "seal": {
+        "file": "FI.png",
+        "date": [
+          0.33008,
+          0.69043,
+          0.36328,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.2832,
+            0.50293,
+            0.03809
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23633,
+          0.87402,
+          0.52637
+        ]
+      },
+      "postage": "FI.webp"
+    },
+    "IE": {
+      "name": {
+        "en": "Ireland",
+        "ko": "아일랜드"
+      },
+      "seal": {
+        "file": "IE.png",
+        "date": [
+          0.4043,
+          0.77832,
+          0.21387,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.19043,
+            0.25195,
+            0.06445
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.08789,
+          0.63965,
+          0.82422
+        ]
+      },
+      "postage": "IE.webp"
+    },
+    "TR": {
+      "name": {
+        "en": "Turkiye",
+        "ko": "튀르키예"
+      },
+      "seal": {
+        "file": "TR.png",
+        "date": [
+          0.36719,
+          0.68066,
+          0.26562,
+          0.04004
+        ],
+        "name": {
+          "box": [
+            0.2959,
+            0.28809,
+            0.4082,
+            0.05469
+          ]
+        },
+        "bbox": [
+          0.10352,
+          0.21484,
+          0.79199,
+          0.57031
+        ]
+      },
+      "postage": "TR.webp"
+    },
+    "US": {
+      "name": {
+        "en": "United States",
+        "ko": "미국"
+      },
+      "seal": {
+        "file": "US.png",
+        "date": [
+          0.306641,
+          0.69531,
+          0.386719,
+          0.05469
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.12695,
+          0.16016,
+          0.74609,
+          0.67969
+        ]
+      },
+      "postage": "US.webp"
+    },
+    "CA": {
+      "name": {
+        "en": "Canada",
+        "ko": "캐나다"
+      },
+      "seal": {
+        "file": "CA.png",
+        "date": [
+          0.38086,
+          0.77441,
+          0.23926,
+          0.04004
+        ],
+        "name": {
+          "box": [
+            0.36719,
+            0.20605,
+            0.29004,
+            0.05469
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.0918,
+          0.63965,
+          0.81641
+        ]
+      },
+      "postage": "CA.webp"
+    },
+    "MX": {
+      "name": {
+        "en": "Mexico",
+        "ko": "멕시코"
+      },
+      "seal": {
+        "file": "MX.png",
+        "date": [
+          0.34961,
+          0.75586,
+          0.32324,
+          0.05273
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.27832,
+            0.3916,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.14551,
+          0.86035,
+          0.70898
+        ]
+      },
+      "postage": "MX.webp"
+    },
+    "KR": {
+      "name": {
+        "en": "South Korea",
+        "ko": "대한민국"
+      },
+      "seal": {
+        "file": "KR.png",
+        "date": [
+          0.276367,
+          0.81934,
+          0.448242,
+          0.05859
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.15625,
+          0.06934,
+          0.6875,
+          0.86035
+        ]
+      },
+      "postage": "KR.webp"
+    },
+    "JP": {
+      "name": {
+        "en": "Japan",
+        "ko": "일본"
+      },
+      "seal": {
+        "file": "JP.png",
+        "date": [
+          0.407227,
+          0.71387,
+          0.313477,
+          0.0625
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.06934,
+          0.07129,
+          0.86035,
+          0.85645
+        ]
+      },
+      "postage": "JP.webp"
+    },
+    "CN": {
+      "name": {
+        "en": "China",
+        "ko": "중국"
+      },
+      "seal": {
+        "file": "CN.png",
+        "date": [
+          0.32324,
+          0.78809,
+          0.35352,
+          0.04883
+        ],
+        "name": {
+          "box": [
+            0.30664,
+            0.29688,
+            0.3877,
+            0.07129
+          ]
+        },
+        "bbox": [
+          0.07422,
+          0.12012,
+          0.85156,
+          0.75977
+        ]
+      },
+      "postage": "CN.webp"
+    },
+    "TW": {
+      "name": {
+        "en": "Taiwan",
+        "ko": "대만"
+      },
+      "seal": {
+        "file": "TW.png",
+        "date": [
+          0.32129,
+          0.79102,
+          0.35742,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.3418,
+            0.24023,
+            0.33984,
+            0.05957
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.12988,
+          0.86035,
+          0.73926
+        ]
+      },
+      "postage": "TW.webp"
+    },
+    "MN": {
+      "name": {
+        "en": "Mongolia",
+        "ko": "몽골"
+      },
+      "seal": {
+        "file": "MN.png",
+        "date": [
+          0.33789,
+          0.66797,
+          0.32324,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.31055,
+            0.3916,
+            0.05469
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.18457,
+          0.86035,
+          0.63086
+        ]
+      },
+      "postage": "MN.webp"
+    },
+    "VN": {
+      "name": {
+        "en": "Vietnam",
+        "ko": "베트남"
+      },
+      "seal": {
+        "file": "VN.png",
+        "date": [
+          0.33887,
+          0.76074,
+          0.32227,
+          0.04492
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.28906,
+            0.3916,
+            0.0459
+          ]
+        },
+        "bbox": [
+          0.07031,
+          0.13867,
+          0.85938,
+          0.72266
+        ]
+      },
+      "postage": "VN.webp"
+    },
+    "TH": {
+      "name": {
+        "en": "Thailand",
+        "ko": "태국"
+      },
+      "seal": {
+        "file": "TH.png",
+        "date": [
+          0.38184,
+          0.70117,
+          0.25977,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.3125,
+            0.29883,
+            0.35254,
+            0.04004
+          ]
+        },
+        "bbox": [
+          0.1123,
+          0.1748,
+          0.77441,
+          0.65039
+        ]
+      },
+      "postage": "TH.webp"
+    },
+    "ID": {
+      "name": {
+        "en": "Indonesia",
+        "ko": "인도네시아"
+      },
+      "seal": {
+        "file": "ID.png",
+        "date": [
+          0.35352,
+          0.6875,
+          0.29297,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.30273,
+            0.39844,
+            0.03711
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21777,
+          0.87402,
+          0.56445
+        ]
+      },
+      "postage": "ID.webp"
+    },
+    "PH": {
+      "name": {
+        "en": "Philippines",
+        "ko": "필리핀"
+      },
+      "seal": {
+        "file": "PH.png",
+        "date": [
+          0.35352,
+          0.67871,
+          0.29297,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.30664,
+            0.39844,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.22852,
+          0.87402,
+          0.54199
+        ]
+      },
+      "postage": "PH.webp"
+    },
+    "MY": {
+      "name": {
+        "en": "Malaysia",
+        "ko": "말레이시아"
+      },
+      "seal": {
+        "file": "MY.png",
+        "date": [
+          0.39258,
+          0.77148,
+          0.21387,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.19727,
+            0.25195,
+            0.05566
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.08887,
+          0.63965,
+          0.82129
+        ]
+      },
+      "postage": "MY.webp"
+    },
+    "SG": {
+      "name": {
+        "en": "Singapore",
+        "ko": "싱가포르"
+      },
+      "seal": {
+        "file": "SG.png",
+        "date": [
+          0.31836,
+          0.69434,
+          0.36328,
+          0.03027
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.27832,
+            0.50293,
+            0.05762
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.2373,
+          0.87402,
+          0.52539
+        ]
+      },
+      "postage": "SG.webp"
+    },
+    "BR": {
+      "name": {
+        "en": "Brazil",
+        "ko": "브라질"
+      },
+      "postage": "BR.webp"
+    },
+    "AU": {
+      "name": {
+        "en": "Australia",
+        "ko": "호주"
+      },
+      "postage": "AU.webp"
+    },
+    "ET": {
+      "name": {
+        "en": "Ethiopia",
+        "ko": "에티오피아"
+      },
+      "seal": {
+        "file": "ET.png",
+        "date": [
+          0.335938,
+          0.83984,
+          0.359375,
+          0.07324
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.11523,
+          0.06934,
+          0.76855,
+          0.86035
+        ]
+      },
+      "postage": "ET.webp"
+    },
+    "KE": {
+      "name": {
+        "en": "Kenya",
+        "ko": "케냐"
+      },
+      "seal": {
+        "file": "KE.png",
+        "date": [
+          0.347656,
+          0.81836,
+          0.337891,
+          0.05273
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.19922,
+          0.06445,
+          0.60059,
+          0.87012
+        ]
+      },
+      "postage": "KE.webp"
+    },
+    "MG": {
+      "name": {
+        "en": "Madagascar",
+        "ko": "마다가스카르"
+      },
+      "seal": {
+        "file": "MG.png",
+        "date": [
+          0.331055,
+          0.68652,
+          0.337891,
+          0.06055
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.0625,
+          0.18945,
+          0.87402,
+          0.62109
+        ]
+      },
+      "postage": "MG.webp"
+    },
+    "ZA": {
+      "name": {
+        "en": "South Africa",
+        "ko": "남아프리카공화국"
+      },
+      "seal": {
+        "file": "ZA.png",
+        "date": [
+          0.313477,
+          0.67773,
+          0.374023,
+          0.05664
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.0625,
+          0.18457,
+          0.87402,
+          0.63086
+        ]
+      },
+      "postage": "ZA.webp"
+    },
+    "RU": {
+      "name": {
+        "en": "Russia",
+        "ko": "러시아",
+        "local": "Россия"
+      },
+      "seal": {
+        "file": "RU.png",
+        "date": [
+          0.341797,
+          0.6582,
+          0.326172,
+          0.06055
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.09082,
+          0.08496,
+          0.81836,
+          0.83008
+        ]
+      },
+      "postage": "RU.webp"
+    },
+    "AO": {
+      "name": {
+        "en": "Angola",
+        "ko": "앙골라"
+      },
+      "postage": "AO.webp"
+    },
+    "CL": {
+      "name": {
+        "en": "Chile",
+        "ko": "칠레"
+      },
+      "postage": "CL.webp"
+    },
+    "EG": {
+      "name": {
+        "en": "Egypt",
+        "ko": "이집트"
+      },
+      "postage": "EG.webp"
+    },
+    "GA": {
+      "name": {
+        "en": "Gabon",
+        "ko": "가봉"
+      },
+      "postage": "GA.webp"
+    },
+    "KP": {
+      "name": {
+        "en": "North Korea",
+        "ko": "북한"
+      },
+      "postage": "KP.webp"
+    },
+    "MV": {
+      "name": {
+        "en": "Maldives",
+        "ko": "몰디브"
+      },
+      "postage": "MV.webp"
+    },
+    "NP": {
+      "name": {
+        "en": "Nepal",
+        "ko": "네팔"
+      },
+      "postage": "NP.webp"
+    },
+    "PE": {
+      "name": {
+        "en": "Peru",
+        "ko": "페루"
+      },
+      "postage": "PE.webp"
+    },
+    "PY": {
+      "name": {
+        "en": "Paraguay",
+        "ko": "파라과이"
+      },
+      "postage": "PY.webp"
+    },
+    "SK": {
+      "name": {
+        "en": "Slovakia",
+        "ko": "슬로바키아"
+      },
+      "postage": "SK.webp"
+    },
+    "SM": {
+      "name": {
+        "en": "San Marino",
+        "ko": "산마리노"
+      },
+      "postage": "SM.webp"
+    },
+    "TC": {
+      "name": {
+        "en": "Turks and Caicos",
+        "ko": "터크스 케이커스 제도"
+      },
+      "postage": "TC.webp"
+    },
+    "TZ": {
+      "name": {
+        "en": "Tanzania",
+        "ko": "탄자니아"
+      },
+      "postage": "TZ.webp"
+    },
+    "UG": {
+      "name": {
+        "en": "Uganda",
+        "ko": "우간다"
+      },
+      "postage": "UG.webp"
+    },
+    "VA": {
+      "name": {
+        "en": "Vatican City",
+        "ko": "바티칸"
+      },
+      "postage": "VA.webp"
+    }
+  },
+  "cities": {
+    "GB-london": {
+      "name": {
+        "en": "London",
+        "ko": "런던"
+      },
+      "seal": {
+        "file": "GB-london.png",
+        "date": [
+          0.38477,
+          0.6748,
+          0.25391,
+          0.02832
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.32324,
+            0.33984,
+            0.04297
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.22266,
+          0.86035,
+          0.55371
+        ]
+      },
+      "country": "GB",
+      "aliases": [
+        "London",
+        "런던"
+      ],
+      "postage": "GB-london.webp"
+    },
+    "GB-manchester": {
+      "name": {
+        "en": "Manchester",
+        "ko": "맨체스터"
+      },
+      "seal": {
+        "file": "GB-manchester.png",
+        "date": [
+          0.37109,
+          0.71094,
+          0.25781,
+          0.03125
+        ],
+        "bbox": [
+          0.0625,
+          0.2168,
+          0.87402,
+          0.56543
+        ]
+      },
+      "country": "GB",
+      "aliases": [
+        "Manchester",
+        "맨체스터"
+      ],
+      "postage": "GB-manchester.webp"
+    },
+    "GB-edinburgh": {
+      "name": {
+        "en": "Edinburgh",
+        "ko": "에든버러"
+      },
+      "seal": {
+        "file": "GB-edinburgh.png",
+        "date": [
+          0.31836,
+          0.71094,
+          0.36328,
+          0.0459
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.26074,
+            0.50293,
+            0.04785
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.20312,
+          0.87402,
+          0.59375
+        ]
+      },
+      "country": "GB",
+      "aliases": [
+        "Edinburgh",
+        "에든버러"
+      ],
+      "postage": "GB-edinburgh.webp"
+    },
+    "FR-paris": {
+      "name": {
+        "en": "Paris",
+        "ko": "파리"
+      },
+      "seal": {
+        "file": "FR-paris.png",
+        "date": [
+          0.38867,
+          0.7041,
+          0.22363,
+          0.03125
+        ],
+        "name": {
+          "box": [
+            0.33887,
+            0.28613,
+            0.3457,
+            0.04395
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21582,
+          0.87402,
+          0.56836
+        ]
+      },
+      "country": "FR",
+      "aliases": [
+        "Paris",
+        "파리"
+      ],
+      "postage": "FR-paris.webp"
+    },
+    "FR-lyon": {
+      "name": {
+        "en": "Lyon",
+        "ko": "리옹"
+      },
+      "seal": {
+        "file": "FR-lyon.png",
+        "date": [
+          0.39258,
+          0.79199,
+          0.21387,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.37402,
+            0.18945,
+            0.25195,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.08887,
+          0.63965,
+          0.82227
+        ]
+      },
+      "country": "FR",
+      "aliases": [
+        "Lyon",
+        "리옹"
+      ],
+      "postage": "FR-lyon.webp"
+    },
+    "FR-marseille": {
+      "name": {
+        "en": "Marseille",
+        "ko": "마르세유"
+      },
+      "seal": {
+        "file": "FR-marseille.png",
+        "date": [
+          0.36719,
+          0.79395,
+          0.28906,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.18164,
+            0.3916,
+            0.06934
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.06934,
+          0.86035,
+          0.86035
+        ]
+      },
+      "country": "FR",
+      "aliases": [
+        "Marseille",
+        "마르세유"
+      ],
+      "postage": "FR-marseille.webp"
+    },
+    "DE-berlin": {
+      "name": {
+        "en": "Berlin",
+        "ko": "베를린"
+      },
+      "seal": {
+        "file": "DE-berlin.png",
+        "date": [
+          0.381836,
+          0.82812,
+          0.237305,
+          0.05957
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.33984,
+          0.06934,
+          0.32031,
+          0.86035
+        ]
+      },
+      "country": "DE",
+      "aliases": [
+        "Berlin",
+        "베를린"
+      ],
+      "postage": "DE-berlin.webp"
+    },
+    "DE-munich": {
+      "name": {
+        "en": "Munich",
+        "ko": "뮌헨",
+        "local": "München"
+      },
+      "seal": {
+        "file": "DE-munich.png",
+        "date": [
+          0.33594,
+          0.70508,
+          0.32812,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.27734,
+            0.50293,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23242,
+          0.87402,
+          0.53418
+        ]
+      },
+      "country": "DE",
+      "aliases": [
+        "Munich",
+        "뮌헨",
+        "München"
+      ],
+      "postage": "DE-munich.webp"
+    },
+    "DE-hamburg": {
+      "name": {
+        "en": "Hamburg",
+        "ko": "함부르크"
+      },
+      "seal": {
+        "file": "DE-hamburg.png",
+        "date": [
+          0.34961,
+          0.7793,
+          0.32324,
+          0.0498
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.27344,
+            0.3916,
+            0.06055
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.13574,
+          0.86035,
+          0.72852
+        ]
+      },
+      "country": "DE",
+      "aliases": [
+        "Hamburg",
+        "함부르크"
+      ],
+      "postage": "DE-hamburg.webp"
+    },
+    "DE-frankfurt": {
+      "name": {
+        "en": "Frankfurt",
+        "ko": "프랑크푸르트",
+        "local": "Frankfurt am Main"
+      },
+      "seal": {
+        "file": "DE-frankfurt.png",
+        "date": [
+          0.38574,
+          0.71191,
+          0.22852,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.33594,
+            0.2793,
+            0.35254,
+            0.04199
+          ]
+        },
+        "bbox": [
+          0.1123,
+          0.2002,
+          0.77539,
+          0.59961
+        ]
+      },
+      "country": "DE",
+      "aliases": [
+        "Frankfurt",
+        "프랑크푸르트",
+        "Frankfurt am Main"
+      ],
+      "postage": "DE-frankfurt.webp"
+    },
+    "IT-rome": {
+      "name": {
+        "en": "Rome",
+        "ko": "로마",
+        "local": "Roma"
+      },
+      "seal": {
+        "file": "IT-rome.png",
+        "date": [
+          0.35547,
+          0.76953,
+          0.28906,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.20117,
+            0.3916,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07324,
+          0.86035,
+          0.85254
+        ]
+      },
+      "country": "IT",
+      "aliases": [
+        "Rome",
+        "로마",
+        "Roma"
+      ],
+      "postage": "IT-rome.webp"
+    },
+    "IT-milan": {
+      "name": {
+        "en": "Milan",
+        "ko": "밀라노",
+        "local": "Milano"
+      },
+      "seal": {
+        "file": "IT-milan.png",
+        "date": [
+          0.38867,
+          0.71777,
+          0.22363,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.34766,
+            0.2832,
+            0.30469,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.16504,
+          0.1748,
+          0.66992,
+          0.65039
+        ]
+      },
+      "country": "IT",
+      "aliases": [
+        "Milan",
+        "밀라노",
+        "Milano"
+      ],
+      "postage": "IT-milan.webp"
+    },
+    "IT-naples": {
+      "name": {
+        "en": "Naples",
+        "ko": "나폴리",
+        "local": "Napoli"
+      },
+      "seal": {
+        "file": "IT-naples.png",
+        "date": [
+          0.37109,
+          0.67969,
+          0.25781,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.3125,
+            0.30273,
+            0.39844,
+            0.05566
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24121,
+          0.87402,
+          0.51758
+        ]
+      },
+      "country": "IT",
+      "aliases": [
+        "Naples",
+        "나폴리",
+        "Napoli"
+      ],
+      "postage": "IT-naples.webp"
+    },
+    "IT-florence": {
+      "name": {
+        "en": "Florence",
+        "ko": "피렌체",
+        "local": "Firenze"
+      },
+      "seal": {
+        "file": "IT-florence.png",
+        "date": [
+          0.31836,
+          0.69336,
+          0.36328,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.35156,
+            0.27344,
+            0.25,
+            0.05957
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.2334,
+          0.87402,
+          0.53223
+        ]
+      },
+      "country": "IT",
+      "aliases": [
+        "Florence",
+        "피렌체",
+        "Firenze"
+      ],
+      "postage": "IT-florence.webp"
+    },
+    "ES-madrid": {
+      "name": {
+        "en": "Madrid",
+        "ko": "마드리드"
+      },
+      "seal": {
+        "file": "ES-madrid.png",
+        "date": [
+          0.37988,
+          0.71484,
+          0.24023,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.31445,
+            0.27832,
+            0.37109,
+            0.03418
+          ]
+        },
+        "bbox": [
+          0.0918,
+          0.2002,
+          0.81543,
+          0.59961
+        ]
+      },
+      "country": "ES",
+      "aliases": [
+        "Madrid",
+        "마드리드"
+      ],
+      "postage": "ES-madrid.webp"
+    },
+    "ES-barcelona": {
+      "name": {
+        "en": "Barcelona",
+        "ko": "바르셀로나"
+      },
+      "seal": {
+        "file": "ES-barcelona.png",
+        "date": [
+          0.38086,
+          0.79004,
+          0.23926,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.18262,
+            0.29004,
+            0.05762
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.08008,
+          0.63965,
+          0.83984
+        ]
+      },
+      "country": "ES",
+      "aliases": [
+        "Barcelona",
+        "바르셀로나"
+      ],
+      "postage": "ES-barcelona.webp"
+    },
+    "ES-seville": {
+      "name": {
+        "en": "Seville",
+        "ko": "세비야",
+        "local": "Sevilla"
+      },
+      "seal": {
+        "file": "ES-seville.png",
+        "date": [
+          0.36719,
+          0.79395,
+          0.28906,
+          0.04883
+        ],
+        "name": {
+          "box": [
+            0.31641,
+            0.17383,
+            0.3916,
+            0.05957
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07324,
+          0.86035,
+          0.85254
+        ]
+      },
+      "country": "ES",
+      "aliases": [
+        "Seville",
+        "세비야",
+        "Sevilla"
+      ],
+      "postage": "ES-seville.webp"
+    },
+    "PT-lisbon": {
+      "name": {
+        "en": "Lisbon",
+        "ko": "리스본",
+        "local": "Lisboa"
+      },
+      "seal": {
+        "file": "PT-lisbon.png",
+        "date": [
+          0.37109,
+          0.70117,
+          0.25781,
+          0.0293
+        ],
+        "name": {
+          "box": [
+            0.33887,
+            0.28125,
+            0.3457,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21875,
+          0.87402,
+          0.56152
+        ]
+      },
+      "country": "PT",
+      "aliases": [
+        "Lisbon",
+        "리스본",
+        "Lisboa"
+      ],
+      "postage": "PT-lisbon.webp"
+    },
+    "PT-porto": {
+      "name": {
+        "en": "Porto",
+        "ko": "포르투"
+      },
+      "seal": {
+        "file": "PT-porto.png",
+        "date": [
+          0.33594,
+          0.68945,
+          0.32812,
+          0.03027
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.29883,
+            0.50293,
+            0.05859
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23633,
+          0.87402,
+          0.52734
+        ]
+      },
+      "country": "PT",
+      "aliases": [
+        "Porto",
+        "포르투"
+      ],
+      "postage": "PT-porto.webp"
+    },
+    "NL-amsterdam": {
+      "name": {
+        "en": "Amsterdam",
+        "ko": "암스테르담"
+      },
+      "seal": {
+        "file": "NL-amsterdam.png",
+        "date": [
+          0.4043,
+          0.71582,
+          0.21387,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.33594,
+            0.27344,
+            0.3291,
+            0.0332
+          ]
+        },
+        "bbox": [
+          0.1377,
+          0.2002,
+          0.72461,
+          0.59961
+        ]
+      },
+      "country": "NL",
+      "aliases": [
+        "Amsterdam",
+        "암스테르담"
+      ],
+      "postage": "NL-amsterdam.webp"
+    },
+    "NL-rotterdam": {
+      "name": {
+        "en": "Rotterdam",
+        "ko": "로테르담"
+      },
+      "seal": {
+        "file": "NL-rotterdam.png",
+        "date": [
+          0.4043,
+          0.75098,
+          0.21387,
+          0.03613
+        ],
+        "name": {
+          "box": [
+            0.36719,
+            0.21777,
+            0.29004,
+            0.05078
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.08887,
+          0.63965,
+          0.82129
+        ]
+      },
+      "country": "NL",
+      "aliases": [
+        "Rotterdam",
+        "로테르담"
+      ],
+      "postage": "NL-rotterdam.webp"
+    },
+    "BE-brussels": {
+      "name": {
+        "en": "Brussels",
+        "ko": "브뤼셀",
+        "local": "Bruxelles"
+      },
+      "seal": {
+        "file": "BE-brussels.png",
+        "date": [
+          0.35547,
+          0.70996,
+          0.28809,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.3252,
+            0.28125,
+            0.34961,
+            0.04785
+          ]
+        },
+        "bbox": [
+          0.11523,
+          0.1748,
+          0.76953,
+          0.65039
+        ]
+      },
+      "country": "BE",
+      "aliases": [
+        "Brussels",
+        "브뤼셀",
+        "Bruxelles",
+        "Brussel"
+      ],
+      "postage": "BE-brussels.webp"
+    },
+    "BE-antwerp": {
+      "name": {
+        "en": "Antwerp",
+        "ko": "앤트워프",
+        "local": "Antwerpen"
+      },
+      "seal": {
+        "file": "BE-antwerp.png",
+        "date": [
+          0.38281,
+          0.68555,
+          0.25781,
+          0.03613
+        ],
+        "bbox": [
+          0.0625,
+          0.21777,
+          0.87402,
+          0.56348
+        ]
+      },
+      "country": "BE",
+      "aliases": [
+        "Antwerp",
+        "앤트워프",
+        "Antwerpen"
+      ],
+      "postage": "BE-antwerp.webp"
+    },
+    "CH-bern": {
+      "name": {
+        "en": "Bern",
+        "ko": "베른",
+        "local": "Berne"
+      },
+      "seal": {
+        "file": "CH-bern.png",
+        "date": [
+          0.34082,
+          0.81152,
+          0.31836,
+          0.04004
+        ],
+        "name": {
+          "box": [
+            0.32617,
+            0.21973,
+            0.34863,
+            0.04004
+          ]
+        },
+        "bbox": [
+          0.11621,
+          0.12012,
+          0.7666,
+          0.75977
+        ]
+      },
+      "country": "CH",
+      "aliases": [
+        "Bern",
+        "베른",
+        "Berne"
+      ],
+      "postage": "CH-bern.webp"
+    },
+    "CH-zurich": {
+      "name": {
+        "en": "Zurich",
+        "ko": "취리히",
+        "local": "Zürich"
+      },
+      "seal": {
+        "file": "CH-zurich.png",
+        "date": [
+          0.37305,
+          0.70898,
+          0.25391,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.3623,
+            0.26953,
+            0.29883,
+            0.04297
+          ]
+        },
+        "bbox": [
+          0.12109,
+          0.2002,
+          0.75684,
+          0.59961
+        ]
+      },
+      "country": "CH",
+      "aliases": [
+        "Zurich",
+        "취리히",
+        "Zürich"
+      ],
+      "postage": "CH-zurich.webp"
+    },
+    "CH-geneva": {
+      "name": {
+        "en": "Geneva",
+        "ko": "제네바",
+        "local": "Genève"
+      },
+      "seal": {
+        "file": "CH-geneva.png",
+        "date": [
+          0.39258,
+          0.75781,
+          0.21387,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.21484,
+            0.29004,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.09375,
+          0.63965,
+          0.81152
+        ]
+      },
+      "country": "CH",
+      "aliases": [
+        "Geneva",
+        "제네바",
+        "Genève"
+      ],
+      "postage": "CH-geneva.webp"
+    },
+    "AT-vienna": {
+      "name": {
+        "en": "Vienna",
+        "ko": "빈",
+        "local": "Wien"
+      },
+      "seal": {
+        "file": "AT-vienna.png",
+        "date": [
+          0.39453,
+          0.73047,
+          0.21191,
+          0.02344
+        ],
+        "name": {
+          "box": [
+            0.3457,
+            0.2832,
+            0.28418,
+            0.04492
+          ]
+        },
+        "bbox": [
+          0.13965,
+          0.1748,
+          0.7207,
+          0.65039
+        ]
+      },
+      "country": "AT",
+      "aliases": [
+        "Vienna",
+        "빈",
+        "Wien"
+      ],
+      "postage": "AT-vienna.webp"
+    },
+    "AT-salzburg": {
+      "name": {
+        "en": "Salzburg",
+        "ko": "잘츠부르크"
+      },
+      "seal": {
+        "file": "AT-salzburg.png",
+        "date": [
+          0.35352,
+          0.66016,
+          0.29297,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.27539,
+            0.31738,
+            0.4502,
+            0.0459
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24512,
+          0.87402,
+          0.50879
+        ]
+      },
+      "country": "AT",
+      "aliases": [
+        "Salzburg",
+        "잘츠부르크"
+      ],
+      "postage": "AT-salzburg.webp"
+    },
+    "CZ-prague": {
+      "name": {
+        "en": "Prague",
+        "ko": "프라하",
+        "local": "Praha"
+      },
+      "seal": {
+        "file": "CZ-prague.png",
+        "date": [
+          0.34961,
+          0.78125,
+          0.32324,
+          0.05078
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.25391,
+            0.33984,
+            0.04688
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.12598,
+          0.86035,
+          0.74707
+        ]
+      },
+      "country": "CZ",
+      "aliases": [
+        "Prague",
+        "프라하",
+        "Praha"
+      ],
+      "postage": "CZ-prague.webp"
+    },
+    "CZ-brno": {
+      "name": {
+        "en": "Brno",
+        "ko": "브르노"
+      },
+      "seal": {
+        "file": "CZ-brno.png",
+        "date": [
+          0.39453,
+          0.70312,
+          0.23535,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.31836,
+            0.28613,
+            0.3623,
+            0.03613
+          ]
+        },
+        "bbox": [
+          0.10156,
+          0.2002,
+          0.79688,
+          0.59961
+        ]
+      },
+      "country": "CZ",
+      "aliases": [
+        "Brno",
+        "브르노"
+      ],
+      "postage": "CZ-brno.webp"
+    },
+    "PL-warsaw": {
+      "name": {
+        "en": "Warsaw",
+        "ko": "바르샤바",
+        "local": "Warszawa"
+      },
+      "seal": {
+        "file": "PL-warsaw.png",
+        "date": [
+          0.38477,
+          0.80078,
+          0.25391,
+          0.03613
+        ],
+        "name": {
+          "box": [
+            0.3418,
+            0.17578,
+            0.33984,
+            0.06055
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.0752,
+          0.86035,
+          0.84863
+        ]
+      },
+      "country": "PL",
+      "aliases": [
+        "Warsaw",
+        "바르샤바",
+        "Warszawa"
+      ],
+      "postage": "PL-warsaw.webp"
+    },
+    "PL-krakow": {
+      "name": {
+        "en": "Krakow",
+        "ko": "크라쿠프",
+        "local": "Kraków"
+      },
+      "seal": {
+        "file": "PL-krakow.png",
+        "date": [
+          0.37305,
+          0.71582,
+          0.25488,
+          0.02637
+        ],
+        "bbox": [
+          0.11914,
+          0.1748,
+          0.76172,
+          0.65039
+        ]
+      },
+      "country": "PL",
+      "aliases": [
+        "Krakow",
+        "크라쿠프",
+        "Kraków"
+      ],
+      "postage": "PL-krakow.webp"
+    },
+    "HU-budapest": {
+      "name": {
+        "en": "Budapest",
+        "ko": "부다페스트"
+      },
+      "seal": {
+        "file": "HU-budapest.png",
+        "date": [
+          0.31836,
+          0.6875,
+          0.36328,
+          0.0459
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.2793,
+            0.50293,
+            0.02051
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23828,
+          0.87402,
+          0.52344
+        ]
+      },
+      "country": "HU",
+      "aliases": [
+        "Budapest",
+        "부다페스트"
+      ],
+      "postage": "HU-budapest.webp"
+    },
+    "HU-debrecen": {
+      "name": {
+        "en": "Debrecen",
+        "ko": "데브레첸"
+      },
+      "seal": {
+        "file": "HU-debrecen.png",
+        "date": [
+          0.3584,
+          0.79688,
+          0.30664,
+          0.04102
+        ],
+        "name": {
+          "box": [
+            0.33789,
+            0.23047,
+            0.32324,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.09082,
+          0.12012,
+          0.81836,
+          0.75977
+        ]
+      },
+      "country": "HU",
+      "aliases": [
+        "Debrecen",
+        "데브레첸"
+      ],
+      "postage": "HU-debrecen.webp"
+    },
+    "GR-athens": {
+      "name": {
+        "en": "Athens",
+        "ko": "아테네",
+        "local": "Αθήνα"
+      },
+      "seal": {
+        "file": "GR-athens.png",
+        "date": [
+          0.39258,
+          0.78223,
+          0.21387,
+          0.04199
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.20898,
+            0.29004,
+            0.04785
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.09082,
+          0.63965,
+          0.81836
+        ]
+      },
+      "country": "GR",
+      "aliases": [
+        "Athens",
+        "아테네",
+        "Αθήνα"
+      ],
+      "postage": "GR-athens.webp"
+    },
+    "GR-thessaloniki": {
+      "name": {
+        "en": "Thessaloniki",
+        "ko": "테살로니키",
+        "local": "Θεσσαλονίκη"
+      },
+      "seal": {
+        "file": "GR-thessaloniki.png",
+        "date": [
+          0.38477,
+          0.7959,
+          0.25391,
+          0.0459
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.19141,
+            0.3916,
+            0.05664
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07129,
+          0.86035,
+          0.85645
+        ]
+      },
+      "country": "GR",
+      "aliases": [
+        "Thessaloniki",
+        "테살로니키",
+        "Θεσσαλονίκη"
+      ],
+      "postage": "GR-thessaloniki.webp"
+    },
+    "SE-stockholm": {
+      "name": {
+        "en": "Stockholm",
+        "ko": "스톡홀름",
+        "local": "Stockholm"
+      },
+      "seal": {
+        "file": "SE-stockholm.png",
+        "date": [
+          0.37109,
+          0.68848,
+          0.25781,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.35547,
+            0.29297,
+            0.04004
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24512,
+          0.87402,
+          0.50879
+        ]
+      },
+      "country": "SE",
+      "aliases": [
+        "Stockholm",
+        "스톡홀름"
+      ],
+      "postage": "SE-stockholm.webp"
+    },
+    "SE-gothenburg": {
+      "name": {
+        "en": "Gothenburg",
+        "ko": "예테보리",
+        "local": "Göteborg"
+      },
+      "seal": {
+        "file": "SE-gothenburg.png",
+        "date": [
+          0.33008,
+          0.74414,
+          0.33984,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.26367,
+            0.22949,
+            0.47168,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.08984,
+          0.17969,
+          0.81934,
+          0.63965
+        ]
+      },
+      "country": "SE",
+      "aliases": [
+        "Gothenburg",
+        "예테보리",
+        "Göteborg"
+      ],
+      "postage": "SE-gothenburg.webp"
+    },
+    "NO-oslo": {
+      "name": {
+        "en": "Oslo",
+        "ko": "오슬로"
+      },
+      "seal": {
+        "file": "NO-oslo.png",
+        "date": [
+          0.36133,
+          0.68848,
+          0.27832,
+          0.04004
+        ],
+        "name": {
+          "box": [
+            0.34766,
+            0.27832,
+            0.32812,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.08496,
+          0.2002,
+          0.83008,
+          0.59961
+        ]
+      },
+      "country": "NO",
+      "aliases": [
+        "Oslo",
+        "오슬로"
+      ],
+      "postage": "NO-oslo.webp"
+    },
+    "NO-bergen": {
+      "name": {
+        "en": "Bergen",
+        "ko": "베르겐"
+      },
+      "seal": {
+        "file": "NO-bergen.png",
+        "date": [
+          0.4043,
+          0.78223,
+          0.21387,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.2041,
+            0.25195,
+            0.05859
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.10059,
+          0.63965,
+          0.79883
+        ]
+      },
+      "country": "NO",
+      "aliases": [
+        "Bergen",
+        "베르겐"
+      ],
+      "postage": "NO-bergen.webp"
+    },
+    "DK-copenhagen": {
+      "name": {
+        "en": "Copenhagen",
+        "ko": "코펜하겐",
+        "local": "København"
+      },
+      "seal": {
+        "file": "DK-copenhagen.png",
+        "date": [
+          0.38281,
+          0.71094,
+          0.23535,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.33984,
+            0.2793,
+            0.32031,
+            0.04102
+          ]
+        },
+        "bbox": [
+          0.14746,
+          0.1748,
+          0.70508,
+          0.65039
+        ]
+      },
+      "country": "DK",
+      "aliases": [
+        "Copenhagen",
+        "코펜하겐",
+        "København"
+      ],
+      "postage": "DK-copenhagen.webp"
+    },
+    "DK-aarhus": {
+      "name": {
+        "en": "Aarhus",
+        "ko": "오르후스",
+        "local": "Århus"
+      },
+      "seal": {
+        "file": "DK-aarhus.png",
+        "date": [
+          0.33594,
+          0.68359,
+          0.32812,
+          0.0293
+        ],
+        "name": {
+          "box": [
+            0.24805,
+            0.30762,
+            0.50293,
+            0.0498
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.22266,
+          0.87402,
+          0.55469
+        ]
+      },
+      "country": "DK",
+      "aliases": [
+        "Aarhus",
+        "오르후스",
+        "Århus"
+      ],
+      "postage": "DK-aarhus.webp"
+    },
+    "FI-helsinki": {
+      "name": {
+        "en": "Helsinki",
+        "ko": "헬싱키"
+      },
+      "seal": {
+        "file": "FI-helsinki.png",
+        "date": [
+          0.33203,
+          0.80664,
+          0.33691,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.33984,
+            0.21289,
+            0.32031,
+            0.05566
+          ]
+        },
+        "bbox": [
+          0.09473,
+          0.12012,
+          0.81055,
+          0.75977
+        ]
+      },
+      "country": "FI",
+      "aliases": [
+        "Helsinki",
+        "헬싱키"
+      ],
+      "postage": "FI-helsinki.webp"
+    },
+    "FI-tampere": {
+      "name": {
+        "en": "Tampere",
+        "ko": "탐페레"
+      },
+      "seal": {
+        "file": "FI-tampere.png",
+        "date": [
+          0.36719,
+          0.71289,
+          0.26562,
+          0.03027
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.26465,
+            0.3125,
+            0.0498
+          ]
+        },
+        "bbox": [
+          0.10352,
+          0.2002,
+          0.79199,
+          0.59961
+        ]
+      },
+      "country": "FI",
+      "aliases": [
+        "Tampere",
+        "탐페레"
+      ],
+      "postage": "FI-tampere.webp"
+    },
+    "IE-dublin": {
+      "name": {
+        "en": "Dublin",
+        "ko": "더블린"
+      },
+      "seal": {
+        "file": "IE-dublin.png",
+        "date": [
+          0.35547,
+          0.79199,
+          0.28906,
+          0.05078
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.19531,
+            0.3916,
+            0.07031
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.06934,
+          0.86035,
+          0.86035
+        ]
+      },
+      "country": "IE",
+      "aliases": [
+        "Dublin",
+        "더블린"
+      ],
+      "postage": "IE-dublin.webp"
+    },
+    "IE-cork": {
+      "name": {
+        "en": "Cork",
+        "ko": "코크"
+      },
+      "seal": {
+        "file": "IE-cork.png",
+        "date": [
+          0.38086,
+          0.70508,
+          0.2373,
+          0.02832
+        ],
+        "name": {
+          "box": [
+            0.33887,
+            0.28418,
+            0.32227,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.14453,
+          0.1748,
+          0.70996,
+          0.65039
+        ]
+      },
+      "country": "IE",
+      "aliases": [
+        "Cork",
+        "코크"
+      ],
+      "postage": "IE-cork.webp"
+    },
+    "TR-ankara": {
+      "name": {
+        "en": "Ankara",
+        "ko": "앙카라"
+      },
+      "seal": {
+        "file": "TR-ankara.png",
+        "date": [
+          0.32422,
+          0.72754,
+          0.35156,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.2793,
+            0.25781,
+            0.4873,
+            0.0498
+          ]
+        },
+        "bbox": [
+          0.07617,
+          0.17969,
+          0.84668,
+          0.63965
+        ]
+      },
+      "country": "TR",
+      "aliases": [
+        "Ankara",
+        "앙카라"
+      ],
+      "postage": "TR-ankara.webp"
+    },
+    "TR-istanbul": {
+      "name": {
+        "en": "Istanbul",
+        "ko": "이스탄불",
+        "local": "İstanbul"
+      },
+      "seal": {
+        "file": "TR-istanbul.png",
+        "date": [
+          0.33789,
+          0.78223,
+          0.32324,
+          0.04883
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.24805,
+            0.3916,
+            0.07227
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.12988,
+          0.86035,
+          0.73926
+        ]
+      },
+      "country": "TR",
+      "aliases": [
+        "Istanbul",
+        "이스탄불",
+        "İstanbul"
+      ],
+      "postage": "TR-istanbul.webp"
+    },
+    "TR-izmir": {
+      "name": {
+        "en": "Izmir",
+        "ko": "이즈미르",
+        "local": "İzmir"
+      },
+      "seal": {
+        "file": "TR-izmir.png",
+        "date": [
+          0.39551,
+          0.70996,
+          0.23242,
+          0.03613
+        ],
+        "name": {
+          "box": [
+            0.35645,
+            0.26562,
+            0.31055,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.10645,
+          0.2002,
+          0.78613,
+          0.59961
+        ]
+      },
+      "country": "TR",
+      "aliases": [
+        "Izmir",
+        "이즈미르",
+        "İzmir"
+      ],
+      "postage": "TR-izmir.webp"
+    },
+    "US-washington-dc": {
+      "name": {
+        "en": "Washington D.C.",
+        "ko": "워싱턴 D.C.",
+        "local": "Washington DC"
+      },
+      "seal": {
+        "file": "US-washington-dc.png",
+        "date": [
+          0.334961,
+          0.64844,
+          0.335938,
+          0.04395
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.09668,
+          0.18457,
+          0.80566,
+          0.62988
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "Washington D.C.",
+        "워싱턴 D.C.",
+        "Washington DC",
+        "Washington, D.C."
+      ],
+      "postage": "US-washington-dc.webp"
+    },
+    "US-new-york": {
+      "name": {
+        "en": "New York",
+        "ko": "뉴욕"
+      },
+      "seal": {
+        "file": "US-new-york.png",
+        "date": [
+          0.305664,
+          0.7002,
+          0.387695,
+          0.05469
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.0625,
+          0.19824,
+          0.87402,
+          0.60352
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "New York",
+        "뉴욕"
+      ],
+      "postage": "US-new-york.webp"
+    },
+    "US-los-angeles": {
+      "name": {
+        "en": "Los Angeles",
+        "ko": "로스앤젤레스"
+      },
+      "seal": {
+        "file": "US-los-angeles.png",
+        "date": [
+          0.328125,
+          0.62695,
+          0.349609,
+          0.05273
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.08398,
+          0.16992,
+          0.83203,
+          0.66016
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "Los Angeles",
+        "로스앤젤레스"
+      ],
+      "postage": "US-los-angeles.webp"
+    },
+    "US-chicago": {
+      "name": {
+        "en": "Chicago",
+        "ko": "시카고"
+      },
+      "seal": {
+        "file": "US-chicago.png",
+        "date": [
+          0.33887,
+          0.73145,
+          0.3457,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.29688,
+            0.24512,
+            0.42871,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.08398,
+          0.17969,
+          0.83203,
+          0.63965
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "Chicago",
+        "시카고"
+      ],
+      "postage": "US-chicago.webp"
+    },
+    "US-san-francisco": {
+      "name": {
+        "en": "San Francisco",
+        "ko": "샌프란시스코"
+      },
+      "seal": {
+        "file": "US-san-francisco.png",
+        "date": [
+          0.303711,
+          0.71582,
+          0.391602,
+          0.05273
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.08301,
+          0.17969,
+          0.83301,
+          0.63965
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "San Francisco",
+        "샌프란시스코"
+      ],
+      "postage": "US-san-francisco.webp"
+    },
+    "US-california": {
+      "name": {
+        "en": "California",
+        "ko": "캘리포니아"
+      },
+      "seal": {
+        "file": "US-california.png",
+        "date": [
+          0.36523,
+          0.67773,
+          0.29297,
+          0.03906
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.29883,
+            0.39844,
+            0.03613
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.22559,
+          0.87402,
+          0.54785
+        ]
+      },
+      "country": "US",
+      "aliases": [
+        "California",
+        "캘리포니아"
+      ],
+      "kind": "region",
+      "postage": "US-california.webp"
+    },
+    "CA-ottawa": {
+      "name": {
+        "en": "Ottawa",
+        "ko": "오타와"
+      },
+      "seal": {
+        "file": "CA-ottawa.png",
+        "date": [
+          0.37305,
+          0.80469,
+          0.25391,
+          0.04297
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.17969,
+            0.3916,
+            0.06836
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07129,
+          0.86035,
+          0.85742
+        ]
+      },
+      "country": "CA",
+      "aliases": [
+        "Ottawa",
+        "오타와"
+      ],
+      "postage": "CA-ottawa.webp"
+    },
+    "CA-toronto": {
+      "name": {
+        "en": "Toronto",
+        "ko": "토론토"
+      },
+      "seal": {
+        "file": "CA-toronto.png",
+        "date": [
+          0.38086,
+          0.7002,
+          0.2373,
+          0.0293
+        ],
+        "name": {
+          "box": [
+            0.37207,
+            0.29492,
+            0.2793,
+            0.04395
+          ]
+        },
+        "bbox": [
+          0.14551,
+          0.1748,
+          0.70898,
+          0.65039
+        ]
+      },
+      "country": "CA",
+      "aliases": [
+        "Toronto",
+        "토론토"
+      ],
+      "postage": "CA-toronto.webp"
+    },
+    "CA-vancouver": {
+      "name": {
+        "en": "Vancouver",
+        "ko": "밴쿠버"
+      },
+      "seal": {
+        "file": "CA-vancouver.png",
+        "date": [
+          0.35352,
+          0.67676,
+          0.29297,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.27539,
+            0.31152,
+            0.4502,
+            0.04395
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23438,
+          0.87402,
+          0.53027
+        ]
+      },
+      "country": "CA",
+      "aliases": [
+        "Vancouver",
+        "밴쿠버"
+      ],
+      "postage": "CA-vancouver.webp"
+    },
+    "CA-montreal": {
+      "name": {
+        "en": "Montreal",
+        "ko": "몬트리올",
+        "local": "Montréal"
+      },
+      "seal": {
+        "file": "CA-montreal.png",
+        "date": [
+          0.3252,
+          0.74023,
+          0.34961,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.26953,
+            0.23535,
+            0.48438,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.0791,
+          0.17969,
+          0.8418,
+          0.63965
+        ]
+      },
+      "country": "CA",
+      "aliases": [
+        "Montreal",
+        "몬트리올",
+        "Montréal"
+      ],
+      "postage": "CA-montreal.webp"
+    },
+    "MX-mexico-city": {
+      "name": {
+        "en": "Mexico City",
+        "ko": "멕시코시티",
+        "local": "Ciudad de México"
+      },
+      "seal": {
+        "file": "MX-mexico-city.png",
+        "date": [
+          0.38281,
+          0.69531,
+          0.25781,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.32715,
+            0.27832,
+            0.3457,
+            0.05078
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21582,
+          0.87402,
+          0.56738
+        ]
+      },
+      "country": "MX",
+      "aliases": [
+        "Mexico City",
+        "멕시코시티",
+        "Ciudad de México",
+        "Mexico DF"
+      ],
+      "postage": "MX-mexico-city.webp"
+    },
+    "MX-guadalajara": {
+      "name": {
+        "en": "Guadalajara",
+        "ko": "과달라하라"
+      },
+      "seal": {
+        "file": "MX-guadalajara.png",
+        "date": [
+          0.39258,
+          0.79395,
+          0.21387,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.1875,
+            0.25195,
+            0.05664
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.09277,
+          0.63965,
+          0.81348
+        ]
+      },
+      "country": "MX",
+      "aliases": [
+        "Guadalajara",
+        "과달라하라"
+      ],
+      "postage": "MX-guadalajara.webp"
+    },
+    "MX-monterrey": {
+      "name": {
+        "en": "Monterrey",
+        "ko": "몬테레이"
+      },
+      "seal": {
+        "file": "MX-monterrey.png",
+        "date": [
+          0.35547,
+          0.75391,
+          0.28906,
+          0.0498
+        ],
+        "name": {
+          "box": [
+            0.27832,
+            0.2334,
+            0.44336,
+            0.0752
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07617,
+          0.86035,
+          0.84668
+        ]
+      },
+      "country": "MX",
+      "aliases": [
+        "Monterrey",
+        "몬테레이"
+      ],
+      "postage": "MX-monterrey.webp"
+    },
+    "KR-seoul": {
+      "name": {
+        "en": "Seoul",
+        "ko": "서울",
+        "local": "서울특별시"
+      },
+      "seal": {
+        "file": "KR-seoul.png",
+        "date": [
+          0.35352,
+          0.68262,
+          0.29297,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.29102,
+            0.39844,
+            0.04492
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.2334,
+          0.87402,
+          0.53223
+        ]
+      },
+      "country": "KR",
+      "aliases": [
+        "Seoul",
+        "서울",
+        "서울특별시"
+      ],
+      "postage": "KR-seoul.webp"
+    },
+    "KR-busan": {
+      "name": {
+        "en": "Busan",
+        "ko": "부산",
+        "local": "부산광역시"
+      },
+      "seal": {
+        "file": "KR-busan.png",
+        "date": [
+          0.33594,
+          0.74023,
+          0.375,
+          0.07324
+        ],
+        "name": {
+          "box": [
+            0.2832,
+            0.24121,
+            0.43457,
+            0.04395
+          ]
+        },
+        "bbox": [
+          0.12109,
+          0.17969,
+          0.75684,
+          0.63965
+        ]
+      },
+      "country": "KR",
+      "aliases": [
+        "Busan",
+        "부산",
+        "부산광역시"
+      ],
+      "postage": "KR-busan.webp"
+    },
+    "JP-tokyo": {
+      "name": {
+        "en": "Tokyo",
+        "ko": "도쿄",
+        "local": "東京"
+      },
+      "seal": {
+        "file": "JP-tokyo.png",
+        "date": [
+          0.389648,
+          0.74316,
+          0.320312,
+          0.05469
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.07031,
+          0.06934,
+          0.8584,
+          0.86035
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Tokyo",
+        "도쿄",
+        "東京",
+        "東京都"
+      ],
+      "postage": "JP-tokyo.webp"
+    },
+    "JP-osaka": {
+      "name": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "local": "大阪"
+      },
+      "seal": {
+        "file": "JP-osaka.png",
+        "date": [
+          0.40918,
+          0.69922,
+          0.27832,
+          0.06055
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.06934,
+          0.06934,
+          0.86035,
+          0.86035
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Osaka",
+        "오사카",
+        "大阪",
+        "大阪府"
+      ],
+      "postage": "JP-osaka.webp"
+    },
+    "JP-yokohama": {
+      "name": {
+        "en": "Yokohama",
+        "ko": "요코하마",
+        "local": "横浜"
+      },
+      "seal": {
+        "file": "JP-yokohama.png",
+        "date": [
+          0.37305,
+          0.78711,
+          0.25391,
+          0.04785
+        ],
+        "name": {
+          "box": [
+            0.3418,
+            0.17676,
+            0.33984,
+            0.06641
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85156
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Yokohama",
+        "요코하마",
+        "横浜",
+        "横浜市"
+      ],
+      "postage": "JP-yokohama.webp"
+    },
+    "JP-nagoya": {
+      "name": {
+        "en": "Nagoya",
+        "ko": "나고야",
+        "local": "名古屋"
+      },
+      "seal": {
+        "file": "JP-nagoya.png",
+        "date": [
+          0.37695,
+          0.69531,
+          0.24609,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.33301,
+            0.28223,
+            0.33398,
+            0.04883
+          ]
+        },
+        "bbox": [
+          0.13184,
+          0.1748,
+          0.73535,
+          0.65039
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Nagoya",
+        "나고야",
+        "名古屋",
+        "名古屋市"
+      ],
+      "postage": "JP-nagoya.webp"
+    },
+    "JP-fukuoka": {
+      "name": {
+        "en": "Fukuoka",
+        "ko": "후쿠오카",
+        "local": "福岡"
+      },
+      "seal": {
+        "file": "JP-fukuoka.png",
+        "date": [
+          0.36523,
+          0.66992,
+          0.29297,
+          0.02832
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.30469,
+            0.39844,
+            0.02832
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24805,
+          0.87402,
+          0.50293
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Fukuoka",
+        "후쿠오카",
+        "福岡",
+        "福岡市"
+      ],
+      "postage": "JP-fukuoka.webp"
+    },
+    "JP-sapporo": {
+      "name": {
+        "en": "Sapporo",
+        "ko": "삿포로",
+        "local": "札幌"
+      },
+      "seal": {
+        "file": "JP-sapporo.png",
+        "date": [
+          0.306641,
+          0.625,
+          0.259766,
+          0.05859
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.06445,
+          0.12109,
+          0.87012,
+          0.75684
+        ]
+      },
+      "country": "JP",
+      "aliases": [
+        "Sapporo",
+        "삿포로",
+        "札幌",
+        "札幌市"
+      ],
+      "postage": "JP-sapporo.webp"
+    },
+    "CN-beijing": {
+      "name": {
+        "en": "Beijing",
+        "ko": "베이징",
+        "local": "北京"
+      },
+      "seal": {
+        "file": "CN-beijing.png",
+        "date": [
+          0.35352,
+          0.69531,
+          0.29297,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.35059,
+            0.28809,
+            0.3457,
+            0.04102
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21582,
+          0.87402,
+          0.56836
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Beijing",
+        "베이징",
+        "北京",
+        "北京市"
+      ],
+      "postage": "CN-beijing.webp"
+    },
+    "CN-shanghai": {
+      "name": {
+        "en": "Shanghai",
+        "ko": "상하이",
+        "local": "上海"
+      },
+      "seal": {
+        "file": "CN-shanghai.png",
+        "date": [
+          0.39258,
+          0.79688,
+          0.21387,
+          0.04102
+        ],
+        "name": {
+          "box": [
+            0.35547,
+            0.18262,
+            0.29004,
+            0.05957
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.07227,
+          0.63965,
+          0.85547
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Shanghai",
+        "상하이",
+        "上海",
+        "上海市"
+      ],
+      "postage": "CN-shanghai.webp"
+    },
+    "CN-guangzhou": {
+      "name": {
+        "en": "Guangzhou",
+        "ko": "광저우",
+        "local": "广州"
+      },
+      "seal": {
+        "file": "CN-guangzhou.png",
+        "date": [
+          0.35547,
+          0.78418,
+          0.28906,
+          0.04102
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.18848,
+            0.3916,
+            0.05762
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07324,
+          0.86035,
+          0.85352
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Guangzhou",
+        "광저우",
+        "广州",
+        "广州市"
+      ],
+      "postage": "CN-guangzhou.webp"
+    },
+    "CN-shenzhen": {
+      "name": {
+        "en": "Shenzhen",
+        "ko": "선전",
+        "local": "深圳"
+      },
+      "seal": {
+        "file": "CN-shenzhen.png",
+        "date": [
+          0.38574,
+          0.69141,
+          0.25195,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.32812,
+            0.28711,
+            0.34277,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.12305,
+          0.1748,
+          0.75293,
+          0.65039
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Shenzhen",
+        "선전",
+        "深圳",
+        "深圳市"
+      ],
+      "postage": "CN-shenzhen.webp"
+    },
+    "CN-chengdu": {
+      "name": {
+        "en": "Chengdu",
+        "ko": "청두",
+        "local": "成都"
+      },
+      "seal": {
+        "file": "CN-chengdu.png",
+        "date": [
+          0.35352,
+          0.65332,
+          0.29297,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.31445,
+            0.39844,
+            0.04102
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.25,
+          0.87402,
+          0.49902
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Chengdu",
+        "청두",
+        "成都",
+        "成都市"
+      ],
+      "postage": "CN-chengdu.webp"
+    },
+    "CN-chongqing": {
+      "name": {
+        "en": "Chongqing",
+        "ko": "충칭",
+        "local": "重庆"
+      },
+      "seal": {
+        "file": "CN-chongqing.png",
+        "date": [
+          0.33594,
+          0.68945,
+          0.32812,
+          0.03027
+        ],
+        "name": {
+          "box": [
+            0.27539,
+            0.29785,
+            0.4502,
+            0.04785
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24219,
+          0.87402,
+          0.51562
+        ]
+      },
+      "country": "CN",
+      "aliases": [
+        "Chongqing",
+        "충칭",
+        "重庆",
+        "重庆市"
+      ],
+      "postage": "CN-chongqing.webp"
+    },
+    "TW-taipei": {
+      "name": {
+        "en": "Taipei",
+        "ko": "타이베이",
+        "local": "台北"
+      },
+      "seal": {
+        "file": "TW-taipei.png",
+        "date": [
+          0.35352,
+          0.68164,
+          0.29297,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.3125,
+            0.30469,
+            0.39844,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.22266,
+          0.87402,
+          0.55371
+        ]
+      },
+      "country": "TW",
+      "aliases": [
+        "Taipei",
+        "타이베이",
+        "台北",
+        "臺北",
+        "臺北市",
+        "台北市"
+      ],
+      "postage": "TW-taipei.webp"
+    },
+    "TW-kaohsiung": {
+      "name": {
+        "en": "Kaohsiung",
+        "ko": "가오슝",
+        "local": "高雄"
+      },
+      "seal": {
+        "file": "TW-kaohsiung.png",
+        "date": [
+          0.39258,
+          0.7959,
+          0.21387,
+          0.03418
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.18164,
+            0.25195,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.0752,
+          0.63965,
+          0.84961
+        ]
+      },
+      "country": "TW",
+      "aliases": [
+        "Kaohsiung",
+        "가오슝",
+        "高雄",
+        "高雄市"
+      ],
+      "postage": "TW-kaohsiung.webp"
+    },
+    "TW-taichung": {
+      "name": {
+        "en": "Taichung",
+        "ko": "타이중",
+        "local": "台中"
+      },
+      "seal": {
+        "file": "TW-taichung.png",
+        "date": [
+          0.36719,
+          0.77148,
+          0.28906,
+          0.04688
+        ],
+        "name": {
+          "box": [
+            0.3418,
+            0.18457,
+            0.33984,
+            0.06836
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85059
+        ]
+      },
+      "country": "TW",
+      "aliases": [
+        "Taichung",
+        "타이중",
+        "台中",
+        "臺中",
+        "臺中市"
+      ],
+      "postage": "TW-taichung.webp"
+    },
+    "MN-ulaanbaatar": {
+      "name": {
+        "en": "Ulaanbaatar",
+        "ko": "울란바토르",
+        "local": "Улаанбаатар"
+      },
+      "seal": {
+        "file": "MN-ulaanbaatar.png",
+        "date": [
+          0.37109,
+          0.69727,
+          0.25781,
+          0.03223
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.29785,
+            0.39844,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21973,
+          0.87402,
+          0.56055
+        ]
+      },
+      "country": "MN",
+      "aliases": [
+        "Ulaanbaatar",
+        "울란바토르",
+        "Улаанбаатар"
+      ],
+      "postage": "MN-ulaanbaatar.webp"
+    },
+    "MN-darkhan": {
+      "name": {
+        "en": "Darkhan",
+        "ko": "다르항",
+        "local": "Дархан"
+      },
+      "seal": {
+        "file": "MN-darkhan.png",
+        "date": [
+          0.33008,
+          0.69336,
+          0.36328,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.28711,
+            0.28418,
+            0.4502,
+            0.05176
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.23828,
+          0.87402,
+          0.52246
+        ]
+      },
+      "country": "MN",
+      "aliases": [
+        "Darkhan",
+        "다르항",
+        "Дархан"
+      ],
+      "postage": "MN-darkhan.webp"
+    },
+    "VN-hanoi": {
+      "name": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "local": "Hà Nội"
+      },
+      "seal": {
+        "file": "VN-hanoi.png",
+        "date": [
+          0.38281,
+          0.69727,
+          0.25781,
+          0.03516
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.29297,
+            0.39844,
+            0.04297
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21191,
+          0.87402,
+          0.5752
+        ]
+      },
+      "country": "VN",
+      "aliases": [
+        "Hanoi",
+        "하노이",
+        "Hà Nội"
+      ],
+      "postage": "VN-hanoi.webp"
+    },
+    "VN-ho-chi-minh-city": {
+      "name": {
+        "en": "Ho Chi Minh City",
+        "ko": "호찌민",
+        "local": "Hồ Chí Minh"
+      },
+      "seal": {
+        "file": "VN-ho-chi-minh-city.png",
+        "date": [
+          0.40625,
+          0.78516,
+          0.1875,
+          0.0332
+        ],
+        "name": {
+          "box": [
+            0.37402,
+            0.20703,
+            0.25195,
+            0.06445
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.09668,
+          0.63965,
+          0.80566
+        ]
+      },
+      "country": "VN",
+      "aliases": [
+        "Ho Chi Minh City",
+        "호찌민",
+        "Hồ Chí Minh",
+        "Ho Chi Minh",
+        "Saigon",
+        "Sài Gòn"
+      ],
+      "postage": "VN-ho-chi-minh-city.webp"
+    },
+    "VN-da-nang": {
+      "name": {
+        "en": "Da Nang",
+        "ko": "다낭",
+        "local": "Đà Nẵng"
+      },
+      "seal": {
+        "file": "VN-da-nang.png",
+        "date": [
+          0.33789,
+          0.76758,
+          0.32324,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.20898,
+            0.3916,
+            0.0498
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07617,
+          0.86035,
+          0.84766
+        ]
+      },
+      "country": "VN",
+      "aliases": [
+        "Da Nang",
+        "다낭",
+        "Đà Nẵng"
+      ],
+      "postage": "VN-da-nang.webp"
+    },
+    "TH-bangkok": {
+      "name": {
+        "en": "Bangkok",
+        "ko": "방콕",
+        "local": "กรุงเทพมหานคร"
+      },
+      "seal": {
+        "file": "TH-bangkok.png",
+        "date": [
+          0.38672,
+          0.7041,
+          0.22656,
+          0.02539
+        ],
+        "name": {
+          "box": [
+            0.32617,
+            0.29492,
+            0.34863,
+            0.04102
+          ]
+        },
+        "bbox": [
+          0.16016,
+          0.21484,
+          0.67871,
+          0.57031
+        ]
+      },
+      "country": "TH",
+      "aliases": [
+        "Bangkok",
+        "방콕",
+        "กรุงเทพมหานคร",
+        "Krung Thep"
+      ],
+      "postage": "TH-bangkok.webp"
+    },
+    "TH-chiang-mai": {
+      "name": {
+        "en": "Chiang Mai",
+        "ko": "치앙마이",
+        "local": "เชียงใหม่"
+      },
+      "seal": {
+        "file": "TH-chiang-mai.png",
+        "date": [
+          0.33008,
+          0.72852,
+          0.36328,
+          0.03906
+        ],
+        "bbox": [
+          0.0625,
+          0.18848,
+          0.87402,
+          0.62305
+        ]
+      },
+      "country": "TH",
+      "aliases": [
+        "Chiang Mai",
+        "치앙마이",
+        "เชียงใหม่"
+      ],
+      "postage": "TH-chiang-mai.webp"
+    },
+    "TH-phuket": {
+      "name": {
+        "en": "Phuket",
+        "ko": "푸껫",
+        "local": "ภูเก็ต"
+      },
+      "seal": {
+        "file": "TH-phuket.png",
+        "date": [
+          0.33789,
+          0.77148,
+          0.32324,
+          0.05273
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.2793,
+            0.3916,
+            0.05371
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.12891,
+          0.86035,
+          0.74121
+        ]
+      },
+      "country": "TH",
+      "aliases": [
+        "Phuket",
+        "푸껫",
+        "ภูเก็ต"
+      ],
+      "postage": "TH-phuket.webp"
+    },
+    "ID-jakarta": {
+      "name": {
+        "en": "Jakarta",
+        "ko": "자카르타"
+      },
+      "seal": {
+        "file": "ID-jakarta.png",
+        "date": [
+          0.38086,
+          0.78223,
+          0.23926,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.38574,
+            0.17871,
+            0.25195,
+            0.05566
+          ]
+        },
+        "bbox": [
+          0.17969,
+          0.07324,
+          0.63965,
+          0.85254
+        ]
+      },
+      "country": "ID",
+      "aliases": [
+        "Jakarta",
+        "자카르타"
+      ],
+      "postage": "ID-jakarta.webp"
+    },
+    "ID-surabaya": {
+      "name": {
+        "en": "Surabaya",
+        "ko": "수라바야"
+      },
+      "seal": {
+        "file": "ID-surabaya.png",
+        "date": [
+          0.36719,
+          0.77832,
+          0.28906,
+          0.05664
+        ],
+        "name": {
+          "box": [
+            0.31641,
+            0.18164,
+            0.3916,
+            0.05859
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07324,
+          0.86035,
+          0.85254
+        ]
+      },
+      "country": "ID",
+      "aliases": [
+        "Surabaya",
+        "수라바야"
+      ],
+      "postage": "ID-surabaya.webp"
+    },
+    "ID-bali": {
+      "name": {
+        "en": "Bali",
+        "ko": "발리"
+      },
+      "seal": {
+        "file": "ID-bali.png",
+        "date": [
+          0.40137,
+          0.69922,
+          0.2207,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.33008,
+            0.29102,
+            0.34082,
+            0.03418
+          ]
+        },
+        "bbox": [
+          0.125,
+          0.1748,
+          0.75,
+          0.65039
+        ]
+      },
+      "country": "ID",
+      "aliases": [
+        "Bali",
+        "발리"
+      ],
+      "kind": "region",
+      "postage": "ID-bali.webp"
+    },
+    "PH-manila": {
+      "name": {
+        "en": "Manila",
+        "ko": "마닐라"
+      },
+      "seal": {
+        "file": "PH-manila.png",
+        "date": [
+          0.34375,
+          0.7373,
+          0.33691,
+          0.0293
+        ],
+        "name": {
+          "box": [
+            0.2793,
+            0.24414,
+            0.46582,
+            0.05273
+          ]
+        },
+        "bbox": [
+          0.09473,
+          0.17969,
+          0.81055,
+          0.63965
+        ]
+      },
+      "country": "PH",
+      "aliases": [
+        "Manila",
+        "마닐라"
+      ],
+      "postage": "PH-manila.webp"
+    },
+    "PH-cebu": {
+      "name": {
+        "en": "Cebu",
+        "ko": "세부"
+      },
+      "seal": {
+        "file": "PH-cebu.png",
+        "date": [
+          0.32129,
+          0.76367,
+          0.35742,
+          0.05176
+        ],
+        "name": {
+          "box": [
+            0.30469,
+            0.27051,
+            0.3916,
+            0.07227
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.13965,
+          0.86035,
+          0.71973
+        ]
+      },
+      "country": "PH",
+      "aliases": [
+        "Cebu",
+        "세부"
+      ],
+      "postage": "PH-cebu.webp"
+    },
+    "PH-davao": {
+      "name": {
+        "en": "Davao",
+        "ko": "다바오"
+      },
+      "seal": {
+        "file": "PH-davao.png",
+        "date": [
+          0.35938,
+          0.68359,
+          0.25781,
+          0.03809
+        ],
+        "name": {
+          "box": [
+            0.30078,
+            0.30273,
+            0.39844,
+            0.03418
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.21484,
+          0.87402,
+          0.56934
+        ]
+      },
+      "country": "PH",
+      "aliases": [
+        "Davao",
+        "다바오"
+      ],
+      "postage": "PH-davao.webp"
+    },
+    "MY-kuala-lumpur": {
+      "name": {
+        "en": "Kuala Lumpur",
+        "ko": "쿠알라룸푸르"
+      },
+      "seal": {
+        "file": "MY-kuala-lumpur.png",
+        "date": [
+          0.35547,
+          0.79395,
+          0.28906,
+          0.04395
+        ],
+        "name": {
+          "box": [
+            0.35352,
+            0.18262,
+            0.33984,
+            0.05566
+          ]
+        },
+        "bbox": [
+          0.06934,
+          0.07422,
+          0.86035,
+          0.85059
+        ]
+      },
+      "country": "MY",
+      "aliases": [
+        "Kuala Lumpur",
+        "쿠알라룸푸르"
+      ],
+      "postage": "MY-kuala-lumpur.webp"
+    },
+    "MY-johor-bahru": {
+      "name": {
+        "en": "Johor Bahru",
+        "ko": "조호르바루"
+      },
+      "seal": {
+        "file": "MY-johor-bahru.png",
+        "date": [
+          0.37109,
+          0.68848,
+          0.25879,
+          0.03711
+        ],
+        "name": {
+          "box": [
+            0.32422,
+            0.29395,
+            0.35059,
+            0.04395
+          ]
+        },
+        "bbox": [
+          0.11426,
+          0.1748,
+          0.77148,
+          0.65039
+        ]
+      },
+      "country": "MY",
+      "aliases": [
+        "Johor Bahru",
+        "조호르바루"
+      ],
+      "postage": "MY-johor-bahru.webp"
+    },
+    "MY-penang": {
+      "name": {
+        "en": "Penang",
+        "ko": "페낭",
+        "local": "Pulau Pinang"
+      },
+      "seal": {
+        "file": "MY-penang.png",
+        "date": [
+          0.37109,
+          0.6875,
+          0.25781,
+          0.02539
+        ],
+        "name": {
+          "box": [
+            0.35156,
+            0.29785,
+            0.25,
+            0.04492
+          ]
+        },
+        "bbox": [
+          0.0625,
+          0.24023,
+          0.87402,
+          0.51953
+        ]
+      },
+      "country": "MY",
+      "aliases": [
+        "Penang",
+        "페낭",
+        "Pulau Pinang",
+        "Pinang"
+      ],
+      "kind": "region",
+      "postage": "MY-penang.webp"
+    },
+    "SG-singapore": {
+      "name": {
+        "en": "Singapore",
+        "ko": "싱가포르",
+        "local": "新加坡"
+      },
+      "seal": {
+        "file": "SG-singapore.png",
+        "date": [
+          0.32227,
+          0.78125,
+          0.35547,
+          0.04492
+        ],
+        "name": {
+          "box": [
+            0.33105,
+            0.24707,
+            0.33789,
+            0.06348
+          ]
+        },
+        "bbox": [
+          0.07227,
+          0.12012,
+          0.85547,
+          0.75977
+        ]
+      },
+      "country": "SG",
+      "aliases": [
+        "Singapore",
+        "싱가포르",
+        "新加坡",
+        "Singapura",
+        "சிங்கப்பூர்"
+      ],
+      "postage": "SG-singapore.webp"
+    },
+    "BR-sao-paulo": {
+      "country": "BR",
+      "name": {
+        "en": "Sao Paulo",
+        "ko": "상파울루",
+        "local": "São Paulo"
+      },
+      "aliases": [
+        "Sao Paulo",
+        "상파울루",
+        "São Paulo"
+      ],
+      "seal": {
+        "file": "BR-sao-paulo.png",
+        "date": [
+          0.301758,
+          0.64453,
+          0.399414,
+          0.05859
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.16992,
+          0.08984,
+          0.66016,
+          0.82031
+        ]
+      },
+      "postage": "BR-sao-paulo.webp"
+    },
+    "AU-sydney": {
+      "country": "AU",
+      "name": {
+        "en": "Sydney",
+        "ko": "시드니"
+      },
+      "aliases": [
+        "Sydney",
+        "시드니"
+      ],
+      "seal": {
+        "file": "AU-sydney.png",
+        "date": [
+          0.505859,
+          0.69434,
+          0.351562,
+          0.05371
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.08203,
+          0.20508,
+          0.83594,
+          0.58984
+        ]
+      },
+      "postage": "AU-sydney.webp"
+    },
+    "US-philadelphia": {
+      "country": "US",
+      "name": {
+        "en": "Philadelphia",
+        "ko": "필라델피아"
+      },
+      "aliases": [
+        "Philadelphia",
+        "필라델피아"
+      ],
+      "seal": {
+        "file": "US-philadelphia.png",
+        "date": [
+          0.311523,
+          0.72266,
+          0.376953,
+          0.06445
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.19043,
+          0.08008,
+          0.61816,
+          0.83984
+        ]
+      },
+      "postage": "US-philadelphia.webp"
+    },
+    "US-south-dakota": {
+      "country": "US",
+      "name": {
+        "en": "South Dakota",
+        "ko": "사우스다코타"
+      },
+      "aliases": [
+        "South Dakota",
+        "사우스다코타",
+        "Mount Rushmore"
+      ],
+      "seal": {
+        "file": "US-south-dakota.png",
+        "date": [
+          0.301758,
+          0.73926,
+          0.399414,
+          0.06445
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.11523,
+          0.13867,
+          0.76953,
+          0.72168
+        ]
+      },
+      "kind": "region",
+      "postage": "US-south-dakota.webp"
+    },
+    "US-boston": {
+      "country": "US",
+      "name": {
+        "en": "Boston",
+        "ko": "보스턴"
+      },
+      "aliases": [
+        "Boston",
+        "보스턴"
+      ],
+      "seal": {
+        "file": "US-boston.png",
+        "date": [
+          0.332031,
+          0.45703,
+          0.34375,
+          0.12207
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.16309,
+          0.16016,
+          0.67383,
+          0.67969
+        ]
+      },
+      "postage": "US-boston.webp"
+    },
+    "RU-moscow": {
+      "country": "RU",
+      "name": {
+        "en": "Moscow",
+        "ko": "모스크바",
+        "local": "Москва"
+      },
+      "aliases": [
+        "Moscow",
+        "모스크바",
+        "Москва",
+        "Moskva"
+      ],
+      "seal": {
+        "file": "RU-moscow.png",
+        "date": [
+          0.430664,
+          0.65039,
+          0.285156,
+          0.06934
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.11035,
+          0.18457,
+          0.77832,
+          0.62988
+        ]
+      },
+      "postage": "RU-moscow.webp"
+    },
+    "RU-sochi": {
+      "country": "RU",
+      "name": {
+        "en": "Sochi",
+        "ko": "소치",
+        "local": "Сочи"
+      },
+      "aliases": [
+        "Sochi",
+        "소치",
+        "Сочи"
+      ],
+      "seal": {
+        "file": "RU-sochi.png",
+        "date": [
+          0.288086,
+          0.64551,
+          0.426758,
+          0.06348
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.0625,
+          0.17188,
+          0.87402,
+          0.65625
+        ]
+      },
+      "postage": "RU-sochi.webp"
+    },
+    "RU-volgograd": {
+      "country": "RU",
+      "name": {
+        "en": "Volgograd",
+        "ko": "볼고그라드",
+        "local": "Волгоград"
+      },
+      "aliases": [
+        "Volgograd",
+        "볼고그라드",
+        "Волгоград"
+      ],
+      "seal": {
+        "file": "RU-volgograd.png",
+        "date": [
+          0.34668,
+          0.7373,
+          0.311523,
+          0.05762
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.26367,
+          0.06934,
+          0.47266,
+          0.86035
+        ]
+      },
+      "postage": "RU-volgograd.webp"
+    },
+    "AU-melbourne": {
+      "country": "AU",
+      "name": {
+        "en": "Melbourne",
+        "ko": "멜버른"
+      },
+      "aliases": [
+        "Melbourne",
+        "멜버른",
+        "멜번"
+      ],
+      "postage": "AU-melbourne.webp"
+    },
+    "JP-kyoto": {
+      "country": "JP",
+      "name": {
+        "en": "Kyoto",
+        "ko": "교토",
+        "local": "京都"
+      },
+      "aliases": [
+        "Kyoto",
+        "교토",
+        "京都",
+        "京都市",
+        "京都府"
+      ],
+      "postage": "JP-kyoto.webp"
+    },
+    "KR-jeju": {
+      "country": "KR",
+      "name": {
+        "en": "Jeju",
+        "ko": "제주",
+        "local": "제주특별자치도"
+      },
+      "aliases": [
+        "Jeju",
+        "제주",
+        "제주도",
+        "제주특별자치도",
+        "서귀포",
+        "Seogwipo"
+      ],
+      "postage": "KR-jeju.webp"
+    },
+    "CA-banff": {
+      "country": "CA",
+      "name": {
+        "en": "Banff",
+        "ko": "밴프"
+      },
+      "aliases": [
+        "Banff",
+        "밴프",
+        "Banff National Park",
+        "밴프 국립공원"
+      ],
+      "postage": "CA-banff.webp"
+    },
+    "EE-tallinn": {
+      "country": "EE",
+      "name": {
+        "en": "Tallinn",
+        "ko": "탈린"
+      },
+      "aliases": [
+        "Tallinn",
+        "탈린"
+      ],
+      "postage": "EE-tallinn.webp"
+    },
+    "FR-villandry": {
+      "country": "FR",
+      "name": {
+        "en": "Villandry",
+        "ko": "빌랑드리"
+      },
+      "aliases": [
+        "Villandry",
+        "빌랑드리",
+        "Château de Villandry",
+        "빌랑드리 성"
+      ],
+      "postage": "FR-villandry.webp"
+    },
+    "IN-agra": {
+      "country": "IN",
+      "name": {
+        "en": "Agra",
+        "ko": "아그라"
+      },
+      "aliases": [
+        "Agra",
+        "아그라",
+        "Taj Mahal",
+        "타지마할"
+      ],
+      "postage": "IN-agra.webp"
+    },
+    "IT-pisa": {
+      "country": "IT",
+      "name": {
+        "en": "Pisa",
+        "ko": "피사"
+      },
+      "aliases": [
+        "Pisa",
+        "피사"
+      ],
+      "postage": "IT-pisa.webp"
+    },
+    "JP-aizuwakamatsu": {
+      "country": "JP",
+      "name": {
+        "en": "Aizuwakamatsu",
+        "ko": "아이즈와카마쓰",
+        "local": "会津若松"
+      },
+      "aliases": [
+        "Aizuwakamatsu",
+        "Aizu-Wakamatsu",
+        "Aizu",
+        "아이즈와카마쓰",
+        "아이즈",
+        "会津若松",
+        "会津若松市",
+        "会津"
+      ],
+      "postage": "JP-aizuwakamatsu.webp"
+    },
+    "KR-gyeongju": {
+      "country": "KR",
+      "name": {
+        "en": "Gyeongju",
+        "ko": "경주"
+      },
+      "aliases": [
+        "Gyeongju",
+        "경주",
+        "경주시"
+      ],
+      "postage": "KR-gyeongju.webp"
+    },
+    "LV-riga": {
+      "country": "LV",
+      "name": {
+        "en": "Riga",
+        "ko": "리가"
+      },
+      "aliases": [
+        "Riga",
+        "리가",
+        "Rīga"
+      ],
+      "postage": "LV-riga.webp"
+    },
+    "PT-sintra": {
+      "country": "PT",
+      "name": {
+        "en": "Sintra",
+        "ko": "신트라"
+      },
+      "aliases": [
+        "Sintra",
+        "신트라"
+      ],
+      "postage": "PT-sintra.webp"
+    },
+    "US-honolulu": {
+      "country": "US",
+      "name": {
+        "en": "Honolulu",
+        "ko": "호놀룰루"
+      },
+      "aliases": [
+        "Honolulu",
+        "호놀룰루",
+        "Waikiki",
+        "와이키키"
+      ],
+      "postage": "US-honolulu.webp"
+    },
+    "US-las-vegas": {
+      "country": "US",
+      "name": {
+        "en": "Las Vegas",
+        "ko": "라스베이거스"
+      },
+      "aliases": [
+        "Las Vegas",
+        "라스베이거스",
+        "라스베가스"
+      ],
+      "postage": "US-las-vegas.webp"
+    },
+    "US-miami": {
+      "country": "US",
+      "name": {
+        "en": "Miami",
+        "ko": "마이애미"
+      },
+      "aliases": [
+        "Miami",
+        "마이애미"
+      ],
+      "postage": "US-miami.webp"
+    },
+    "US-texas": {
+      "country": "US",
+      "name": {
+        "en": "Texas",
+        "ko": "텍사스"
+      },
+      "aliases": [
+        "Texas",
+        "텍사스"
+      ],
+      "kind": "region",
+      "postage": "US-texas.webp"
+    }
+  },
+  "regions": {
+    "AFRICA": {
+      "name": {
+        "en": "Africa",
+        "ko": "아프리카 대륙"
+      },
+      "kind": "continent",
+      "aliases": [
+        "Africa",
+        "아프리카 대륙"
+      ],
+      "seal": {
+        "file": "AFRICA.png",
+        "date": [
+          0.301758,
+          0.67676,
+          0.397461,
+          0.06641
+        ],
+        "lettering": "baked",
+        "bbox": [
+          0.17578,
+          0.08008,
+          0.64844,
+          0.83984
+        ]
+      }
+    }
+  }
+}

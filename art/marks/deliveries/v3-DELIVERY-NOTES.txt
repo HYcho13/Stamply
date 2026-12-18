@@ -1,0 +1,18 @@
+STAMPly / reference revision 3
+New artwork: 11 places, 12 designs.
+South Korea, Berlin, Sao Paulo, Sydney, New York, Netherlands, Switzerland,
+Osaka, Japan, Tokyo, United States. Japan has circular JP.png and triangular JP@2.png.
+This revision bakes place names into the artwork, following the user's latest references.
+Dates remain empty; the preview date is not baked into PNGs.
+seal.name is omitted for these files so the app does not draw duplicate place names.
+seal.lettering=baked records this distinction. Unchanged v2 files retain their prior metadata.
+
+Master: art/marks/seal/KEY.png, 1024 x 1024 PNG.
+App: assets/marks/seal/KEY.png, 512 x 512 PNG, grayscale+alpha (LA), pure black.
+Both sizes have at least 6% transparent edge margin.
+assets/marks/manifest.json supplies primary files and measured clear date rectangles.
+assets/marks/variants.json supplies JP@2.png as an alternative to JP.png.
+BR and AU country metadata were added to support the new cities; national fallback art is not supplied.
+Geographic centers/radii are not supplied; available name aliases support address lookup.
+All creation used built-in image_gen. Actual prompts and source records are included.
+The v2 zip remains unchanged as the previous version.

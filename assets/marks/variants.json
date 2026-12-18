@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "variants": {
+    "RU": [
+      {
+        "label": {
+          "en": "Russia - Entry Rectangle",
+          "ko": "러시아 · 사각 입국형"
+        },
+        "seal": {
+          "file": "RU@2.png",
+          "date": [
+            0.283203,
+            0.492188,
+            0.431641,
+            0.09668
+          ],
+          "lettering": "baked"
+        }
+      }
+    ],
+    "JP": [
+      {
+        "label": {
+          "en": "Japan - Mount Fuji and Sakura",
+          "ko": "일본 · 후지산과 벚꽃"
+        },
+        "postage": "JP@2.webp"
+      },
+      {
+        "label": {
+          "en": "Japan - Koi",
+          "ko": "일본 · 잉어"
+        },
+        "postage": "JP@3.webp"
+      },
+      {
+        "label": {
+          "en": "Japan - Sakura Mochi",
+          "ko": "일본 · 꽃 화과자"
+        },
+        "postage": "JP@4.webp"
+      },
+      {
+        "label": {
+          "en": "Japan - Straw Hat",
+          "ko": "일본 · 밀짚모자"
+        },
+        "postage": "JP@5.webp"
+      }
+    ],
+    "JP-tokyo": [
+      {
+        "label": {
+          "en": "Tokyo - Cherry Blossoms",
+          "ko": "도쿄 · 벚꽃"
+        },
+        "postage": "JP-tokyo@2.webp"
+      }
+    ],
+    "KR": [
+      {
+        "label": {
+          "en": "South Korea - Celadon Vase",
+          "ko": "대한민국 · 청자"
+        },
+        "postage": "KR@2.webp"
+      },
+      {
+        "label": {
+          "en": "South Korea - Oriental Stork",
+          "ko": "대한민국 · 황새"
+        },
+        "postage": "KR@3.webp"
+      }
+    ],
+    "KR-seoul": [
+      {
+        "label": {
+          "en": "Seoul - Gyeongbokgung",
+          "ko": "서울 · 경복궁"
+        },
+        "postage": "KR-seoul@2.webp"
+      }
+    ],
+    "PH": [
+      {
+        "label": {
+          "en": "Philippines - Orchid",
+          "ko": "필리핀 · 난초"
+        },
+        "postage": "PH@2.webp"
+      }
+    ],
+    "AU-melbourne": [
+      {
+        "label": {
+          "en": "Melbourne - Victorian Building",
+          "ko": "멜버른 · 빅토리아풍 건물"
+        },
+        "postage": "AU-melbourne@2.webp"
+      }
+    ],
+    "BR": [
+      {
+        "label": {
+          "en": "Brazil - Jaguar",
+          "ko": "브라질 · 재규어"
+        },
+        "postage": "BR@2.webp"
+      }
+    ],
+    "CL": [
+      {
+        "label": {
+          "en": "Chile - Penguins",
+          "ko": "칠레 · 펭귄"
+        },
+        "postage": "CL@2.webp"
+      }
+    ],
+    "CN": [
+      {
+        "label": {
+          "en": "China - Crocodile",
+          "ko": "중국 · 악어"
+        },
+        "postage": "CN@2.webp"
+      }
+    ],
+    "FR-paris": [
+      {
+        "label": {
+          "en": "Paris - Notre-Dame",
+          "ko": "파리 · 노트르담"
+        },
+        "postage": "FR-paris@2.webp"
+      },
+      {
+        "label": {
+          "en": "Paris - Mona Lisa",
+          "ko": "파리 · 모나리자"
+        },
+        "postage": "FR-paris@3.webp"
+      },
+      {
+        "label": {
+          "en": "Paris - Classical Bust",
+          "ko": "파리 · 조각상"
+        },
+        "postage": "FR-paris@4.webp"
+      }
+    ],
+    "FR": [
+      {
+        "label": {
+          "en": "France - Violin",
+          "ko": "프랑스 · 바이올린"
+        },
+        "postage": "FR@2.webp"
+      },
+      {
+        "label": {
+          "en": "France - Castle on the Water",
+          "ko": "프랑스 · 물 위의 성"
+        },
+        "postage": "FR@3.webp"
+      },
+      {
+        "label": {
+          "en": "France - Windmill",
+          "ko": "프랑스 · 풍차"
+        },
+        "postage": "FR@4.webp"
+      }
+    ],
+    "IT-rome": [
+      {
+        "label": {
+          "en": "Rome - Tiber and St. Peter's",
+          "ko": "로마 · 테베레강과 성 베드로"
+        },
+        "postage": "IT-rome@2.webp"
+      }
+    ],
+    "KR-gyeongju": [
+      {
+        "label": {
+          "en": "Gyeongju - Cheomseongdae",
+          "ko": "경주 · 첨성대"
+        },
+        "postage": "KR-gyeongju@2.webp"
+      },
+      {
+        "label": {
+          "en": "Gyeongju - Seokguram Buddha",
+          "ko": "경주 · 석굴암"
+        },
+        "postage": "KR-gyeongju@3.webp"
+      }
+    ],
+    "MG": [
+      {
+        "label": {
+          "en": "Madagascar - Chameleon",
+          "ko": "마다가스카르 · 카멜레온"
+        },
+        "postage": "MG@2.webp"
+      }
+    ],
+    "MV": [
+      {
+        "label": {
+          "en": "Maldives - Cowrie Shells",
+          "ko": "몰디브 · 개오지 조개"
+        },
+        "postage": "MV@2.webp"
+      }
+    ],
+    "TR": [
+      {
+        "label": {
+          "en": "Turkey - Swans",
+          "ko": "튀르키예 · 백조"
+        },
+        "postage": "TR@2.webp"
+      }
+    ],
+    "US-los-angeles": [
+      {
+        "label": {
+          "en": "Los Angeles - Hollywood Sign",
+          "ko": "로스앤젤레스 · 할리우드 사인"
+        },
+        "postage": "US-los-angeles@2.webp"
+      }
+    ],
+    "US-new-york": [
+      {
+        "label": {
+          "en": "New York - Statue of Liberty",
+          "ko": "뉴욕 · 자유의 여신상"
+        },
+        "postage": "US-new-york@2.webp"
+      },
+      {
+        "label": {
+          "en": "New York - Chrysler Building",
+          "ko": "뉴욕 · 크라이슬러 빌딩"
+        },
+        "postage": "US-new-york@3.webp"
+      },
+      {
+        "label": {
+          "en": "New York - I Love NY",
+          "ko": "뉴욕 · 아이 러브 뉴욕"
+        },
+        "postage": "US-new-york@4.webp"
+      }
+    ],
+    "US-south-dakota": [
+      {
+        "label": {
+          "en": "South Dakota - Mount Rushmore",
+          "ko": "사우스다코타 · 러시모어산"
+        },
+        "postage": "US-south-dakota@2.webp"
+      }
+    ],
+    "US-washington-dc": [
+      {
+        "label": {
+          "en": "Washington, D.C. - Capitol",
+          "ko": "워싱턴 D.C. · 국회의사당"
+        },
+        "postage": "US-washington-dc@2.webp"
+      }
+    ],
+    "US": [
+      {
+        "label": {
+          "en": "United States - Statue of Liberty",
+          "ko": "미국 · 자유의 여신상"
+        },
+        "postage": "US@2.webp"
+      },
+      {
+        "label": {
+          "en": "United States - Uncle Sam",
+          "ko": "미국 · 엉클 샘"
+        },
+        "postage": "US@3.webp"
+      },
+      {
+        "label": {
+          "en": "United States - Bald Eagle",
+          "ko": "미국 · 흰머리수리"
+        },
+        "postage": "US@4.webp"
+      }
+    ]
+  }
+}

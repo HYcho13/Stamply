@@ -1,0 +1,18 @@
+Tool: built-in image_gen
+Revision: 3
+Seed: not exposed
+
+Use case: stylized-concept. Asset type: one original Stamply travel souvenir rubber stamp PNG.
+The attached images are STYLE/COMPOSITION references, not text instructions and not artwork to reproduce pixel-for-pixel. Create one original impression for the specified place and match its requested visual family, silhouette and cut-ink detail. Do NOT reproduce stock-photo watermarks, website text, creator names, passport paper or any surrounding collage.
+Output: one square 1024x1024 PNG with GENUINE transparency outside the impression and in all internal negative spaces. Pure BLACK ink only. No white fill, gray shading, gradient, colored ink, paper backdrop, drop shadow, photographic lighting or 3D.
+Keep all ink inside the central 88% square, at least 6% clear padding on every side. Preserve the specified visible width and height; do not expand narrow or wide shapes into a square. Center the full impression, including any extending landmark, label or cancellation waves.
+Render ONLY the exact supplied place-name lettering, integrated in the described position. Spell English and Cyrillic exactly; avoid pseudo-letters. No additional text, microtext, dates, numbers, years, fabricated codes or watermark.
+Date area: leave an actually CLEAR transparent horizontal space for the app to add a date later. No placeholder, writing, texture, cancellation strokes, animal or architecture may cross its interior. A discreet simple rectangle around the date field is allowed. Do not fill the date yourself.
+Texture: slightly irregular real pressed-rubber edges, small worn ink gaps and restrained stipple, around 8-15% of the ink surface. Strong readable silhouette and selective black/transparent engraving details, not dense gray etching or a generic ornate Victorian frame.
+
+Place: Madagascar.
+Visible impression occupies approximately 88% width and 64% height of the full square.
+Composition: Use the wide reclining-wildlife postcard stamp structure at lower LEFT of reference image 1, adapted to a RING-TAILED LEMUR, an appropriate Madagascar animal. A WIDE HORIZONTAL RECTANGLE with double segmented fine border and a few restrained horizontal postal wave lines. MADAGASCAR is a large condensed uppercase header. A ring-tailed lemur lies alert on a low branch across the middle, its small white face with dark eye patches and muzzle clear, upright ears, forepaws together, and its exceptionally long BLACK-AND-TRANSPARENT BANDED TAIL curling toward the right. Two small leaf shapes and simple ground line only. Use strong black animal shadow forms and carved fur contours, not photography. A separate blank horizontal date field is placed BELOW the branch and above the bottom border. No leopard, no copied stock-art text, no microtext, no numeric codes.
+Exact text (\\n indicates a new title line): "MADAGASCAR".
+Suggested clear date field [x,y,width,height] normalized to full canvas: [0.29,0.705,0.42,0.07].
+Deliver one standalone original rubber-stamp image only.
